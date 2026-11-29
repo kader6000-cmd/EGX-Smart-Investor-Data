@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-11-29T21:52:22.415319Z",
+ "date": "2026-11-29",
+ "published": true,
+ "usd_egp_source": "er-api",
+ "sources": {
+  "fx": "ok (frankfurter+er-api)",
+  "metals": "ok",
+  "crypto": "ok"
+ },
+ "errors": {}
+}
