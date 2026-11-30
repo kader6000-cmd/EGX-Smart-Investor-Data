@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T11:01:26.862363Z",
- "market_status": "OPEN",
+ "generated_at": "2026-11-30T19:52:27.118819Z",
+ "market_status": "CLOSED",
  "current_session_date": "2026-11-30",
- "last_official_session_date": null,
- "source": "MUBASHER",
+ "last_official_session_date": "2026-11-29",
+ "source": "EGX_BFF",
  "quotes": [
   {
    "symbol": "AALR",
@@ -387,6 +387,25 @@
    "prev_close": null
   },
   {
+   "symbol": "AMII",
+   "isin": "EGS3E1E1C013",
+   "price": "8.29",
+   "price_money4": 82900,
+   "open": "8.25",
+   "high": "8.62",
+   "low": "8.27",
+   "volume": 2453710,
+   "value_egp": 20666285,
+   "session_date": "2026-11-29",
+   "as_of": null,
+   "source": "EGX_BFF",
+   "price_type": "OFFICIAL_CLOSE",
+   "close_basis": "VWAP_AUCTION",
+   "measured_lag_sec": null,
+   "change_pct": 0.0,
+   "prev_close": "8.29"
+  },
+  {
    "symbol": "AMOC",
    "isin": "EGS380P1C010",
    "price": "11.92",
@@ -632,6 +651,25 @@
    "measured_lag_sec": 8127,
    "change_pct": null,
    "prev_close": null
+  },
+  {
+   "symbol": "BQDC",
+   "isin": "EGS600K1C019",
+   "price": "5.38",
+   "price_money4": 53800,
+   "open": "5.34",
+   "high": "5.38",
+   "low": "5.32",
+   "volume": 24403219,
+   "value_egp": 130663248,
+   "session_date": "2026-11-29",
+   "as_of": null,
+   "source": "EGX_BFF",
+   "price_type": "OFFICIAL_CLOSE",
+   "close_basis": "VWAP_AUCTION",
+   "measured_lag_sec": null,
+   "change_pct": 0.0,
+   "prev_close": "5.38"
   },
   {
    "symbol": "BTFH",
@@ -1888,6 +1926,25 @@
    "prev_close": null
   },
   {
+   "symbol": "GOUR",
+   "isin": "EGS540S1C014",
+   "price": "13.85",
+   "price_money4": 138500,
+   "open": "13.5",
+   "high": "14",
+   "low": "13.51",
+   "volume": 920842,
+   "value_egp": 12655339,
+   "session_date": "2026-11-29",
+   "as_of": null,
+   "source": "EGX_BFF",
+   "price_type": "OFFICIAL_CLOSE",
+   "close_basis": "VWAP_AUCTION",
+   "measured_lag_sec": null,
+   "change_pct": 0.0,
+   "prev_close": "13.85"
+  },
+  {
    "symbol": "GPIM",
    "isin": "EGS213S1C010",
    "price": "1.59",
@@ -1962,6 +2019,25 @@
    "measured_lag_sec": 8106,
    "change_pct": null,
    "prev_close": null
+  },
+  {
+   "symbol": "HALN",
+   "isin": "EGS59231C018",
+   "price": "21.49",
+   "price_money4": 214900,
+   "open": "20.55",
+   "high": "21.5",
+   "low": "20.51",
+   "volume": 1174327,
+   "value_egp": 24515461,
+   "session_date": "2026-11-29",
+   "as_of": null,
+   "source": "EGX_BFF",
+   "price_type": "OFFICIAL_CLOSE",
+   "close_basis": "VWAP_AUCTION",
+   "measured_lag_sec": null,
+   "change_pct": 0.0,
+   "prev_close": "21.49"
   },
   {
    "symbol": "HDBK",

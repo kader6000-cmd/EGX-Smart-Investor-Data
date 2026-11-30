@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T11:01:26.862363Z",
- "mode": "intraday",
- "source": "MUBASHER",
+ "generated_at": "2026-11-30T19:52:27.118819Z",
+ "mode": "reconcile",
+ "source": "EGX_BFF",
  "coverage": 216,
  "universe": 222,
  "published": true,
  "stale": false,
  "freshness": {
   "identical_fraction": 0.0,
-  "compared": 30
+  "compared": 216
  },
  "errors": [],
  "session_date": "2026-11-30",
- "market_status": "OPEN"
+ "market_status": "CLOSED"
 }
