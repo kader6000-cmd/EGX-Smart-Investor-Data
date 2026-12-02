@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T09:59:20Z",
+  "generated_at": "2026-12-02T11:45:00Z",
   "as_of_date": "2026-12-02",
   "source_note": "Seed file 2 Dec 2026: listed/offered entries verified against EGX/FRA announcements as reported by Al Arabiya, Youm7, Arab Finance, Amwal Al Ghad, Mubasher and the EGX price feed; upcoming pipeline names and temp-listing dates from the EGX temporary-listing announcements (Reuters 28 Jun 2026) and the FoudaLens IPO tracker, which compiles EGX disclosures. Every entry carries its own source; a null field means unverified, never guessed.",
   "disclaimer": "معلومات وصفية فقط عن الطروحات، ليست توصية استثمارية.",
@@ -153,7 +153,7 @@
       "par_value_egp": 100.0,
       "prospectus_url": null,
       "source": "FoudaLens IPO tracker (EGX temporary listing, 14 May 2026)",
-      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة؛ الطرح خلال 6 أشهر من القيد المؤقت."
+      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة. القيد المؤقت 14 مايو 2026؛ مهلة الـ 6 أشهر انتهت في 14 نوفمبر 2026 دون إعلان موعد الطرح حتى الآن."
     },
     {
       "id": "MISRTRAVEL",
@@ -183,7 +183,7 @@
       "par_value_egp": 6.0,
       "prospectus_url": null,
       "source": "FoudaLens IPO tracker (EGX temporary listing, 14 May 2026)",
-      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة؛ الطرح خلال 6 أشهر من القيد المؤقت."
+      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة. القيد المؤقت 14 مايو 2026؛ مهلة الـ 6 أشهر انتهت في 14 نوفمبر 2026 دون إعلان موعد الطرح حتى الآن."
     },
     {
       "id": "SEMADCO",
@@ -213,7 +213,7 @@
       "par_value_egp": 10.0,
       "prospectus_url": null,
       "source": "FoudaLens IPO tracker (EGX temporary listing, 14 May 2026)",
-      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة؛ الطرح خلال 6 أشهر من القيد المؤقت."
+      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة. القيد المؤقت 14 مايو 2026؛ مهلة الـ 6 أشهر انتهت في 14 نوفمبر 2026 دون إعلان موعد الطرح حتى الآن."
     },
     {
       "id": "OGCP",
@@ -243,7 +243,7 @@
       "par_value_egp": 1.0,
       "prospectus_url": null,
       "source": "FoudaLens IPO tracker; RAYL IPO page (EGX temporary listing, 19 May 2026)",
-      "notes_ar": "أول شركة ذات غرض استحواذ (SPAC) في البورصة المصرية."
+      "notes_ar": "أول شركة ذات غرض استحواذ (SPAC) في البورصة المصرية. القيد المؤقت 19 مايو 2026؛ مهلة الـ 6 أشهر انتهت في 19 نوفمبر 2026 دون إعلان موعد الطرح حتى الآن."
     },
     {
       "id": "ENPI",
@@ -273,7 +273,7 @@
       "par_value_egp": null,
       "prospectus_url": null,
       "source": "Reuters (28 Jun 2026): temporary listing among 4 state companies",
-      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة."
+      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة. القيد المؤقت 28 يونيو 2026؛ وزير الاستثمار صرّح (رويترز، 28 يونيو 2026) بأن من المتوقع قيد 4 شركات مملوكة للدولة قبل مايو 2027."
     },
     {
       "id": "ELAB",
@@ -303,7 +303,7 @@
       "par_value_egp": null,
       "prospectus_url": null,
       "source": "Reuters (28 Jun 2026): temporary listing among 4 state companies",
-      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة."
+      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة. القيد المؤقت 28 يونيو 2026؛ وزير الاستثمار صرّح (رويترز، 28 يونيو 2026) بأن من المتوقع قيد 4 شركات مملوكة للدولة قبل مايو 2027."
     },
     {
       "id": "PMSC",
@@ -333,7 +333,7 @@
       "par_value_egp": null,
       "prospectus_url": null,
       "source": "Reuters (28 Jun 2026): temporary listing among 4 state companies",
-      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة."
+      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة. القيد المؤقت 28 يونيو 2026؛ وزير الاستثمار صرّح (رويترز، 28 يونيو 2026) بأن من المتوقع قيد 4 شركات مملوكة للدولة قبل مايو 2027."
     },
     {
       "id": "MMHC",
@@ -363,7 +363,7 @@
       "par_value_egp": null,
       "prospectus_url": null,
       "source": "Reuters (28 Jun 2026): temporary listing among 4 state companies",
-      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة."
+      "notes_ar": "ضمن برنامج طروحات الشركات المملوكة للدولة. القيد المؤقت 28 يونيو 2026؛ وزير الاستثمار صرّح (رويترز، 28 يونيو 2026) بأن من المتوقع قيد 4 شركات مملوكة للدولة قبل مايو 2027."
     },
     {
       "id": "NBCC",
