@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T09:13:17.479111Z",
+ "generated_at": "2026-12-03T09:18:07.581264Z",
  "market_status": "OPEN",
  "current_session_date": "2026-12-03",
  "last_official_session_date": "2026-12-02",
- "source": "EGX_BFF",
+ "source": "MAE_LIVE",
  "quotes": [
   {
    "symbol": "AALR",
