@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T10:03:07.766894Z",
+ "generated_at": "2026-12-03T10:18:08.054238Z",
  "mode": "intraday",
  "source": "MAE_LIVE",
  "coverage": 206,
@@ -8,8 +8,8 @@
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.0284,
-  "compared": 211
+  "identical_fraction": 0.0275,
+  "compared": 218
  },
  "errors": [
   "mubasher: Mubasher request failed (https://old-english1.mubasher.info/api/1/stocks/prices?country=eg): The read operation timed out"
