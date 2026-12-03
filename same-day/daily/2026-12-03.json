@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T14:03:05.895215Z",
+ "generated_at": "2026-12-03T16:21:58.265636Z",
  "market_status": "CLOSED",
  "current_session_date": "2026-12-03",
  "last_official_session_date": "2026-12-02",
@@ -21,7 +21,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.4388111888111887,
    "prev_close": "228.8",
    "ticker_match": "universe"
@@ -41,7 +41,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.8161081385525204,
    "prev_close": "71.02",
    "ticker_match": "universe"
@@ -61,7 +61,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -6.565656565656566,
    "prev_close": "1.98",
    "ticker_match": "universe"
@@ -81,7 +81,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.5804597701149425,
    "prev_close": "6.96",
    "ticker_match": "universe"
@@ -101,7 +101,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -0.36900369003690037,
    "prev_close": "13.55",
    "ticker_match": "universe"
@@ -121,7 +121,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -4.608294930875576,
    "prev_close": "2.17",
    "ticker_match": "universe"
@@ -141,7 +141,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.257782792194225,
    "prev_close": "239.31",
    "ticker_match": "universe"
@@ -161,7 +161,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.2514668901927913,
    "prev_close": "47.72",
    "ticker_match": "universe"
@@ -181,7 +181,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": 0.0,
    "prev_close": "2.95",
    "ticker_match": "universe"
@@ -201,7 +201,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -4.584905660377358,
    "prev_close": "53",
    "ticker_match": "universe"
@@ -221,7 +221,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.9411721123212566,
    "prev_close": "134.97",
    "ticker_match": "universe"
@@ -241,7 +241,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.8796992481203008,
    "prev_close": "0.532",
    "ticker_match": "universe"
@@ -261,7 +261,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.1450381679389312,
    "prev_close": "2.62",
    "ticker_match": "universe"
@@ -281,7 +281,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.54048057994563,
    "prev_close": "320.03",
    "ticker_match": "universe"
@@ -301,7 +301,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.7547169811320755,
    "prev_close": "31.8",
    "ticker_match": "universe"
@@ -321,7 +321,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.9077155824508321,
    "prev_close": "19.83",
    "ticker_match": "universe"
@@ -341,7 +341,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.431980906921241,
    "prev_close": "4.19",
    "ticker_match": "universe"
@@ -361,7 +361,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.985074626865672,
    "prev_close": "37.52",
    "ticker_match": "universe"
@@ -381,7 +381,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.25252525252525254,
    "prev_close": "15.84",
    "ticker_match": "universe"
@@ -401,7 +401,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.7471980074719801,
    "prev_close": "8.03",
    "ticker_match": "universe"
@@ -421,7 +421,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.5188216039279867,
    "prev_close": "12.22",
    "ticker_match": "universe"
@@ -441,7 +441,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 9185,
+   "measured_lag_sec": 17518,
    "change_pct": -0.2699055330634278,
    "prev_close": "7.41",
    "ticker_match": "universe"
@@ -461,7 +461,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.8181818181818181,
    "prev_close": "0.275",
    "ticker_match": "universe"
@@ -481,7 +481,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.251103915219311,
    "prev_close": "67.94",
    "ticker_match": "universe"
@@ -501,7 +501,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.3333333333333335,
    "prev_close": "1.2",
    "ticker_match": "universe"
@@ -521,7 +521,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -4.898648648648648,
    "prev_close": "59.2",
    "ticker_match": "universe"
@@ -541,7 +541,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.492537313432836,
    "prev_close": "0.335",
    "ticker_match": "universe"
@@ -561,7 +561,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.0,
    "prev_close": "5.22",
    "ticker_match": "universe"
@@ -581,7 +581,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 3.787103377686796,
    "prev_close": "9.77",
    "ticker_match": "universe"
@@ -601,7 +601,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": 0.06416328027131901,
    "prev_close": "1309.16",
    "ticker_match": "universe"
@@ -621,7 +621,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "name-exact"
@@ -641,7 +641,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -661,7 +661,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.5554351360138723,
    "prev_close": "369.08",
    "ticker_match": "universe"
@@ -681,7 +681,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.966183574879227,
    "prev_close": "4.14",
    "ticker_match": "universe"
@@ -701,7 +701,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.3787878787878788,
    "prev_close": "5.28",
    "ticker_match": "universe"
@@ -721,7 +721,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.36986301369863,
    "prev_close": "2.19",
    "ticker_match": "universe"
@@ -741,7 +741,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -0.7022055187419642,
    "prev_close": "101.11",
    "ticker_match": "universe"
@@ -761,7 +761,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": 1.991550995775498,
    "prev_close": "33.14",
    "ticker_match": "universe"
@@ -781,7 +781,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.245250431778929,
    "prev_close": "5.79",
    "ticker_match": "universe"
@@ -801,7 +801,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.45662100456621,
    "prev_close": "2.19",
    "ticker_match": "universe"
@@ -821,7 +821,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -0.6352826193191073,
    "prev_close": "122.78",
    "ticker_match": "universe"
@@ -841,7 +841,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.9900990099009901,
    "prev_close": "1.01",
    "ticker_match": "universe"
@@ -861,7 +861,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 12785,
+   "measured_lag_sec": 21118,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -881,7 +881,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -901,7 +901,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.5887300252312868,
    "prev_close": "23.78",
    "ticker_match": "universe"
@@ -921,7 +921,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.02594706798131811,
    "prev_close": "38.54",
    "ticker_match": "universe"
@@ -941,7 +941,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.9015256588072122,
    "prev_close": "14.42",
    "ticker_match": "universe"
@@ -961,7 +961,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.18978102189781,
    "prev_close": "4.11",
    "ticker_match": "universe"
@@ -981,7 +981,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.5185480654168328,
    "prev_close": "125.35",
    "ticker_match": "universe"
@@ -1001,7 +1001,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -5.389221556886228,
    "prev_close": "0.501",
    "ticker_match": "universe"
@@ -1021,7 +1021,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.1739130434782608,
    "prev_close": "1.38",
    "ticker_match": "universe"
@@ -1041,7 +1041,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -0.13659437009690817,
    "prev_close": "541.75",
    "ticker_match": "universe"
@@ -1061,7 +1061,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -1081,7 +1081,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 5.05050505050505,
    "prev_close": "0.99",
    "ticker_match": "universe"
@@ -1101,7 +1101,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.7234279354479688,
    "prev_close": "35.94",
    "ticker_match": "universe"
@@ -1121,7 +1121,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.277623542476402,
    "prev_close": "90.05",
    "ticker_match": "universe"
@@ -1141,7 +1141,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 20885,
+   "measured_lag_sec": 29218,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "name-exact"
@@ -1161,7 +1161,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.9603960396039604,
    "prev_close": "2.02",
    "ticker_match": "universe"
@@ -1181,7 +1181,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 8285,
+   "measured_lag_sec": 16618,
    "change_pct": -0.16339869281045752,
    "prev_close": "24.48",
    "ticker_match": "universe"
@@ -1201,7 +1201,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.684563758389262,
    "prev_close": "1.49",
    "ticker_match": "universe"
@@ -1221,7 +1221,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.45217391304347826,
    "prev_close": "57.5",
    "ticker_match": "universe"
@@ -1241,7 +1241,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.1320729053318823,
    "prev_close": "294.08",
    "ticker_match": "universe"
@@ -1261,7 +1261,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.298611111111111,
    "prev_close": "5.76",
    "ticker_match": "universe"
@@ -1281,7 +1281,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.5658129839189994,
    "prev_close": "33.58",
    "ticker_match": "universe"
@@ -1301,7 +1301,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.2903225806451613,
    "prev_close": "1.55",
    "ticker_match": "universe"
@@ -1321,7 +1321,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.8522727272727273,
    "prev_close": "28.16",
    "ticker_match": "universe"
@@ -1341,7 +1341,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -0.8684482421602301,
    "prev_close": "358.11",
    "ticker_match": "universe"
@@ -1361,7 +1361,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.0,
    "prev_close": "2.04",
    "ticker_match": "universe"
@@ -1381,7 +1381,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.668769716088328,
    "prev_close": "158.5",
    "ticker_match": "universe"
@@ -1401,7 +1401,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.758020164986251,
    "prev_close": "21.82",
    "ticker_match": "universe"
@@ -1421,7 +1421,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.2079002079002079,
    "prev_close": "24.05",
    "ticker_match": "universe"
@@ -1441,7 +1441,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.9395744680851064,
    "prev_close": "293.75",
    "ticker_match": "universe"
@@ -1461,7 +1461,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.3497536945812807,
    "prev_close": "50.75",
    "ticker_match": "universe"
@@ -1481,7 +1481,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -1501,7 +1501,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.2380952380952381,
    "prev_close": "10.5",
    "ticker_match": "universe"
@@ -1521,7 +1521,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.6424965580541533,
    "prev_close": "21.79",
    "ticker_match": "universe"
@@ -1541,7 +1541,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -1561,7 +1561,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.8839487565938207,
    "prev_close": "13.27",
    "ticker_match": "universe"
@@ -1581,7 +1581,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -0.6622516556291391,
    "prev_close": "58.89",
    "ticker_match": "universe"
@@ -1601,7 +1601,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.0,
    "prev_close": "2.12",
    "ticker_match": "universe"
@@ -1621,7 +1621,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.6329113924050633,
    "prev_close": "1.58",
    "ticker_match": "universe"
@@ -1641,7 +1641,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.027027027027027,
    "prev_close": "1.48",
    "ticker_match": "universe"
@@ -1661,7 +1661,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -1681,7 +1681,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.7226738934056007,
    "prev_close": "11.07",
    "ticker_match": "universe"
@@ -1701,7 +1701,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -1.8018018018018018,
    "prev_close": "1.11",
    "ticker_match": "universe"
@@ -1721,7 +1721,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.07818608287724785,
    "prev_close": "12.79",
    "ticker_match": "universe"
@@ -1741,7 +1741,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.8926227356261486,
    "prev_close": "38.09",
    "ticker_match": "universe"
@@ -1761,7 +1761,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": 3.7267080745341614,
    "prev_close": "1.61",
    "ticker_match": "universe"
@@ -1781,7 +1781,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": 0.7194244604316546,
    "prev_close": "8.34",
    "ticker_match": "universe"
@@ -1801,7 +1801,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.9246627254812794,
    "prev_close": "131.94",
    "ticker_match": "universe"
@@ -1821,7 +1821,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.09099181073703366,
    "prev_close": "10.99",
    "ticker_match": "universe"
@@ -1841,7 +1841,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.3597122302158273,
    "prev_close": "13.9",
    "ticker_match": "universe"
@@ -1861,7 +1861,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.6935150764147047,
    "prev_close": "48.42",
    "ticker_match": "universe"
@@ -1881,7 +1881,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -1901,7 +1901,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.8579072532699168,
    "prev_close": "67.28",
    "ticker_match": "universe"
@@ -1921,7 +1921,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "name-substring"
@@ -1941,7 +1941,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "name-substring"
@@ -1961,7 +1961,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.5555555555555556,
    "prev_close": "18",
    "ticker_match": "universe"
@@ -1981,7 +1981,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.0835214446952597,
    "prev_close": "22.15",
    "ticker_match": "universe"
@@ -2001,7 +2001,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.3663003663003663,
    "prev_close": "0.546",
    "ticker_match": "universe"
@@ -2021,7 +2021,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.846299810246679,
    "prev_close": "0.527",
    "ticker_match": "universe"
@@ -2041,7 +2041,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.6986027944111777,
    "prev_close": "1.002",
    "ticker_match": "universe"
@@ -2061,7 +2061,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.241518578352181,
    "prev_close": "49.52",
    "ticker_match": "universe"
@@ -2081,7 +2081,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -0.6329113924050633,
    "prev_close": "1.58",
    "ticker_match": "universe"
@@ -2101,7 +2101,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.21849963583394028,
    "prev_close": "13.73",
    "ticker_match": "universe"
@@ -2121,7 +2121,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.5882352941176471,
    "prev_close": "1.7",
    "ticker_match": "universe"
@@ -2141,7 +2141,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.387604070305273,
    "prev_close": "32.43",
    "ticker_match": "universe"
@@ -2161,7 +2161,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -2181,7 +2181,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 20885,
+   "measured_lag_sec": 29218,
    "change_pct": 0.0,
    "prev_close": "0.041",
    "ticker_match": "universe"
@@ -2201,7 +2201,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.6685768863419294,
    "prev_close": "20.94",
    "ticker_match": "universe"
@@ -2221,7 +2221,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "name-exact"
@@ -2241,7 +2241,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 2.9582250649610233,
    "prev_close": "100.06",
    "ticker_match": "universe"
@@ -2261,7 +2261,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.8181818181818181,
    "prev_close": "6.6",
    "ticker_match": "universe"
@@ -2281,7 +2281,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.9070294784580499,
    "prev_close": "26.46",
    "ticker_match": "universe"
@@ -2301,7 +2301,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "name-substring"
@@ -2321,7 +2321,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 2.50280164363093,
    "prev_close": "26.77",
    "ticker_match": "universe"
@@ -2341,7 +2341,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.0555555555555556,
    "prev_close": "18",
    "ticker_match": "universe"
@@ -2361,7 +2361,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.9878982464806125,
    "prev_close": "40.49",
    "ticker_match": "universe"
@@ -2381,7 +2381,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.4804845222072678,
    "prev_close": "0.743",
    "ticker_match": "universe"
@@ -2401,7 +2401,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.25220680958385877,
    "prev_close": "15.86",
    "ticker_match": "universe"
@@ -2421,7 +2421,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "name-exact"
@@ -2441,7 +2441,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.4854368932038835,
    "prev_close": "131.84",
    "ticker_match": "universe"
@@ -2461,7 +2461,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.6199095022624435,
    "prev_close": "26.52",
    "ticker_match": "universe"
@@ -2481,7 +2481,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.227488151658768,
    "prev_close": "21.1",
    "ticker_match": "universe"
@@ -2501,7 +2501,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.004291845493562,
    "prev_close": "6.99",
    "ticker_match": "universe"
@@ -2521,7 +2521,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.6666666666666667,
    "prev_close": "10.2",
    "ticker_match": "universe"
@@ -2541,7 +2541,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.2723558783477077,
    "prev_close": "22.03",
    "ticker_match": "universe"
@@ -2561,7 +2561,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.426564495530013,
    "prev_close": "7.83",
    "ticker_match": "universe"
@@ -2581,7 +2581,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.0494752623688155,
    "prev_close": "6.67",
    "ticker_match": "universe"
@@ -2601,7 +2601,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.185792349726776,
    "prev_close": "1.83",
    "ticker_match": "universe"
@@ -2621,7 +2621,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.4492753623188406,
    "prev_close": "0.345",
    "ticker_match": "universe"
@@ -2641,7 +2641,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.3272348653874758,
    "prev_close": "67.23",
    "ticker_match": "universe"
@@ -2661,7 +2661,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.314917127071823,
    "prev_close": "10.86",
    "ticker_match": "universe"
@@ -2681,7 +2681,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 2.3541453428863868,
    "prev_close": "39.08",
    "ticker_match": "universe"
@@ -2701,7 +2701,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.9508196721311477,
    "prev_close": "0.61",
    "ticker_match": "universe"
@@ -2721,7 +2721,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.9554140127388535,
    "prev_close": "6.28",
    "ticker_match": "universe"
@@ -2741,7 +2741,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.6541353383458646,
    "prev_close": "6.65",
    "ticker_match": "universe"
@@ -2761,7 +2761,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.5576208178438662,
    "prev_close": "5.38",
    "ticker_match": "universe"
@@ -2781,7 +2781,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.4473941512844064,
    "prev_close": "337.51",
    "ticker_match": "universe"
@@ -2801,7 +2801,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.3136381575238203,
    "prev_close": "177.37",
    "ticker_match": "universe"
@@ -2821,7 +2821,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.7874015748031497,
    "prev_close": "1.27",
    "ticker_match": "universe"
@@ -2841,7 +2841,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.746268656716418,
    "prev_close": "6.7",
    "ticker_match": "universe"
@@ -2861,7 +2861,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.7518796992481203,
    "prev_close": "1.33",
    "ticker_match": "universe"
@@ -2881,7 +2881,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.4066496163682864,
    "prev_close": "39.1",
    "ticker_match": "universe"
@@ -2901,7 +2901,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": 0.6345543697721373,
    "prev_close": "34.67",
    "ticker_match": "universe"
@@ -2921,7 +2921,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": 1.6624040920716112,
    "prev_close": "15.64",
    "ticker_match": "universe"
@@ -2941,7 +2941,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.7042939353696325,
    "prev_close": "45.18",
    "ticker_match": "universe"
@@ -2961,7 +2961,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.4561918029181027,
    "prev_close": "136.39",
    "ticker_match": "universe"
@@ -2981,7 +2981,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -0.432845158901416,
    "prev_close": "783.19",
    "ticker_match": "universe"
@@ -3001,7 +3001,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -3021,7 +3021,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.5384615384615385,
    "prev_close": "0.52",
    "ticker_match": "universe"
@@ -3041,7 +3041,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -0.291970802919708,
    "prev_close": "0.685",
    "ticker_match": "universe"
@@ -3061,7 +3061,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.7341772151898733,
    "prev_close": "31.6",
    "ticker_match": "universe"
@@ -3081,7 +3081,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.1987448436343122,
    "prev_close": "283.63",
    "ticker_match": "universe"
@@ -3101,7 +3101,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.20316815339195582,
    "prev_close": "315.01",
    "ticker_match": "universe"
@@ -3121,7 +3121,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 2.0408163265306123,
    "prev_close": "1.96",
    "ticker_match": "universe"
@@ -3141,7 +3141,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.4340056165432729,
    "prev_close": "39.17",
    "ticker_match": "universe"
@@ -3161,7 +3161,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.8968609865470852,
    "prev_close": "6.69",
    "ticker_match": "universe"
@@ -3181,7 +3181,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -3201,7 +3201,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -1.4285714285714286,
    "prev_close": "14",
    "ticker_match": "universe"
@@ -3221,7 +3221,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.4390243902439024,
    "prev_close": "5.33",
    "ticker_match": "universe"
@@ -3241,7 +3241,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -3261,7 +3261,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.28585841600807127,
    "prev_close": "59.47",
    "ticker_match": "universe"
@@ -3281,7 +3281,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.46885465505693236,
    "prev_close": "14.93",
    "ticker_match": "universe"
@@ -3301,7 +3301,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.1600060209227063,
    "prev_close": "265.74",
    "ticker_match": "universe"
@@ -3321,7 +3321,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.563014291901256,
    "prev_close": "23.09",
    "ticker_match": "universe"
@@ -3341,7 +3341,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.15473887814313347,
    "prev_close": "25.85",
    "ticker_match": "universe"
@@ -3361,7 +3361,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.5069173091139508,
    "prev_close": "189.38",
    "ticker_match": "universe"
@@ -3381,7 +3381,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.4784688995215311,
    "prev_close": "2.09",
    "ticker_match": "universe"
@@ -3401,7 +3401,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.9408602150537635,
    "prev_close": "0.744",
    "ticker_match": "universe"
@@ -3421,7 +3421,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.2578616352201257,
    "prev_close": "1.59",
    "ticker_match": "universe"
@@ -3441,7 +3441,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.3806706114398422,
    "prev_close": "20.28",
    "ticker_match": "universe"
@@ -3461,7 +3461,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.1178208073514933,
    "prev_close": "761.75",
    "ticker_match": "universe"
@@ -3481,7 +3481,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.36036036036036034,
    "prev_close": "11.1",
    "ticker_match": "universe"
@@ -3501,7 +3501,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.0065520065520066,
    "prev_close": "24.42",
    "ticker_match": "universe"
@@ -3521,7 +3521,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.06927263730826323,
    "prev_close": "101.05",
    "ticker_match": "universe"
@@ -3541,7 +3541,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.0228671943711523,
    "prev_close": "11.37",
    "ticker_match": "universe"
@@ -3561,7 +3561,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.2820512820512822,
    "prev_close": "0.078",
    "ticker_match": "universe"
@@ -3581,7 +3581,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "universe"
@@ -3601,7 +3601,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.8595988538681948,
    "prev_close": "6.98",
    "ticker_match": "universe"
@@ -3621,7 +3621,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.26413100898045433,
    "prev_close": "18.93",
    "ticker_match": "universe"
@@ -3641,7 +3641,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.848575712143928,
    "prev_close": "6.67",
    "ticker_match": "universe"
@@ -3661,7 +3661,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.4634146341463414,
    "prev_close": "2.05",
    "ticker_match": "universe"
@@ -3681,7 +3681,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.9743135518157662,
    "prev_close": "56.45",
    "ticker_match": "universe"
@@ -3701,7 +3701,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.2091898428053205,
    "prev_close": "8.27",
    "ticker_match": "universe"
@@ -3721,7 +3721,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -4.984423676012461,
    "prev_close": "22.47",
    "ticker_match": "universe"
@@ -3741,7 +3741,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.3824884792626728,
    "prev_close": "6.51",
    "ticker_match": "universe"
@@ -3761,7 +3761,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.3539651837524178,
    "prev_close": "5.17",
    "ticker_match": "universe"
@@ -3781,7 +3781,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.072378595731519,
    "prev_close": "32.33",
    "ticker_match": "universe"
@@ -3801,7 +3801,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.37593984962406013,
    "prev_close": "2.66",
    "ticker_match": "universe"
@@ -3821,7 +3821,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.3413897280966767,
    "prev_close": "13.24",
    "ticker_match": "universe"
@@ -3841,7 +3841,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.5367156208277706,
    "prev_close": "22.47",
    "ticker_match": "universe"
@@ -3861,7 +3861,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": 1.0311425893136132,
    "prev_close": "96.01",
    "ticker_match": "universe"
@@ -3881,7 +3881,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -1.3649962602842185,
    "prev_close": "213.92",
    "ticker_match": "universe"
@@ -3901,9 +3901,29 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -3.6516905633984282,
    "prev_close": "543.31",
+   "ticker_match": "universe"
+  },
+  {
+   "symbol": "SDTI",
+   "isin": "EGS70571C012",
+   "price": "94.2",
+   "price_money4": 942000,
+   "open": "91.7",
+   "high": "94.2",
+   "low": "90.5",
+   "volume": null,
+   "value_egp": null,
+   "session_date": "2026-12-03",
+   "as_of": "2026-12-03T12:15:00Z",
+   "source": "MAE_LIVE",
+   "price_type": "DELAYED",
+   "close_basis": "LAST_TRADE",
+   "measured_lag_sec": 14818,
+   "change_pct": 3.5164835164835164,
+   "prev_close": "91",
    "ticker_match": "universe"
   },
   {
@@ -3921,7 +3941,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.8519352949128103,
    "prev_close": "221.93",
    "ticker_match": "universe"
@@ -3941,7 +3961,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.4282655246252677,
    "prev_close": "4.67",
    "ticker_match": "universe"
@@ -3961,7 +3981,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.055702917771883,
    "prev_close": "15.08",
    "ticker_match": "universe"
@@ -3981,7 +4001,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.5604042259990814,
    "prev_close": "217.7",
    "ticker_match": "universe"
@@ -4001,7 +4021,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.1524822695035462,
    "prev_close": "11.28",
    "ticker_match": "universe"
@@ -4021,7 +4041,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -3.225806451612903,
    "prev_close": "15.5",
    "ticker_match": "universe"
@@ -4041,7 +4061,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.2345679012345678,
    "prev_close": "0.324",
    "ticker_match": "universe"
@@ -4061,7 +4081,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 1.9057171514543632,
    "prev_close": "49.85",
    "ticker_match": "universe"
@@ -4081,7 +4101,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.8968609865470852,
    "prev_close": "8.92",
    "ticker_match": "universe"
@@ -4101,7 +4121,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -2.8150134048257374,
    "prev_close": "119.36",
    "ticker_match": "universe"
@@ -4121,7 +4141,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.2820512820512822,
    "prev_close": "20.28",
    "ticker_match": "universe"
@@ -4141,7 +4161,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.5267175572519085,
    "prev_close": "5.24",
    "ticker_match": "universe"
@@ -4161,7 +4181,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.8301610541727673,
    "prev_close": "13.66",
    "ticker_match": "universe"
@@ -4181,7 +4201,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.5862742844005058,
    "prev_close": "86.99",
    "ticker_match": "universe"
@@ -4201,7 +4221,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.16366612111292964,
    "prev_close": "6.11",
    "ticker_match": "universe"
@@ -4221,7 +4241,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.8653690186536902,
    "prev_close": "12.33",
    "ticker_match": "universe"
@@ -4241,7 +4261,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 5.4018445322793145,
    "prev_close": "15.18",
    "ticker_match": "universe"
@@ -4261,7 +4281,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -0.9742798571337997,
    "prev_close": "473.17",
    "ticker_match": "universe"
@@ -4281,7 +4301,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.3605442176870748,
    "prev_close": "1.47",
    "ticker_match": "universe"
@@ -4301,7 +4321,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.6191950464396285,
    "prev_close": "0.323",
    "ticker_match": "universe"
@@ -4321,7 +4341,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.24067388688327315,
    "prev_close": "16.62",
    "ticker_match": "universe"
@@ -4341,7 +4361,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 8285,
+   "measured_lag_sec": 16618,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "name-substring"
@@ -4361,7 +4381,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "name-substring"
@@ -4381,7 +4401,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.7777777777777777,
    "prev_close": "9",
    "ticker_match": "universe"
@@ -4401,7 +4421,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": null,
    "prev_close": null,
    "ticker_match": "name-substring"
@@ -4421,7 +4441,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": 0.0,
    "prev_close": "0.643",
    "ticker_match": "universe"
@@ -4441,7 +4461,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.9960159362549801,
    "prev_close": "25.1",
    "ticker_match": "universe"
@@ -4461,7 +4481,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 7385,
+   "measured_lag_sec": 15718,
    "change_pct": -1.2083151158631107,
    "prev_close": "503.18",
    "ticker_match": "universe"
@@ -4481,7 +4501,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -0.15272556390977443,
    "prev_close": "170.24",
    "ticker_match": "universe"
@@ -4501,7 +4521,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.6793893129770991,
    "prev_close": "13.1",
    "ticker_match": "universe"
@@ -4521,7 +4541,7 @@
    "source": "MAE_LIVE",
    "price_type": "DELAYED",
    "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 6485,
+   "measured_lag_sec": 14818,
    "change_pct": -1.0174418604651163,
    "prev_close": "6.88",
    "ticker_match": "universe"
