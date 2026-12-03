@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T15:51:26.328562Z",
+ "generated_at": "2026-12-03T16:05:37.696393Z",
  "mode": "close",
  "source": "MAE_LIVE",
  "coverage": 217,
@@ -8,8 +8,8 @@
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.8981,
-  "compared": 216
+  "identical_fraction": 0.8986,
+  "compared": 217
  },
  "errors": [],
  "session_date": "2026-12-03",
