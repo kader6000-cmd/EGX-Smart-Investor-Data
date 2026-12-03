@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T13:18:10.228361Z",
+ "generated_at": "2026-12-03T15:51:26.328562Z",
  "mode": "close",
- "source": "MUBASHER",
+ "source": "MAE_LIVE",
  "coverage": 217,
  "universe": 222,
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.014,
-  "compared": 215
+  "identical_fraction": 0.8981,
+  "compared": 216
  },
  "errors": [],
  "session_date": "2026-12-03",

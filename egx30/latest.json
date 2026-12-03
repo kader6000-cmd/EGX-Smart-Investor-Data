@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T13:18:10.228361Z",
+ "generated_at": "2026-12-03T15:51:26.328562Z",
  "market_status": "CLOSED",
  "current_session_date": "2026-12-03",
  "last_official_session_date": "2026-12-03",
- "source": "MUBASHER",
+ "source": "MAE_LIVE",
  "quotes": [
   {
    "symbol": "AALR",
