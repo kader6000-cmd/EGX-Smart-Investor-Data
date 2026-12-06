@@ -1,21 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T08:03:06.439174Z",
+ "generated_at": "2026-12-06T08:48:04.972941Z",
  "mode": "intraday",
  "source": "MUBASHER",
- "coverage": 217,
+ "coverage": 203,
  "universe": 223,
  "published": true,
- "stale": true,
+ "stale": false,
  "freshness": {
-  "identical_fraction": 0.9954,
-  "compared": 216
+  "identical_fraction": 0.0,
+  "compared": 202
  },
- "errors": [
-  "MAE_LIVE: coverage",
-  "egx_bff: BFF market-watch failed: Pagination incomplete: received 0 rows, API totalCount=1",
-  "eodhd: STUB: EODHD needs EODHD_API_KEY (paid fallback)"
- ],
- "session_date": "2026-12-03",
+ "errors": [],
+ "session_date": "2026-12-06",
  "market_status": "OPEN"
 }
