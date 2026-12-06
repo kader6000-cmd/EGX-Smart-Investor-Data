@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T07:17:11.133005Z",
- "market_status": "CLOSED",
+ "generated_at": "2026-12-06T07:03:12.964939Z",
+ "market_status": "PRE_OPEN",
  "current_session_date": "2026-12-03",
  "last_official_session_date": "2026-12-03",
  "source": "MAE_LIVE",
@@ -2760,6 +2760,25 @@
    "measured_lag_sec": 0,
    "change_pct": -2.156865205335073,
    "prev_close": "796.99"
+  },
+  {
+   "symbol": "MLIC",
+   "isin": "EGS632D1C010",
+   "price": "13.06",
+   "price_money4": 130600,
+   "open": "13.2",
+   "high": "13.24",
+   "low": "12.89",
+   "volume": 92818485,
+   "value_egp": null,
+   "session_date": "2026-12-02",
+   "as_of": "2026-12-02T12:15:00Z",
+   "source": "MAE_LIVE",
+   "price_type": "DELAYED",
+   "close_basis": "LAST_TRADE",
+   "measured_lag_sec": 326892,
+   "change_pct": null,
+   "prev_close": null
   },
   {
    "symbol": "MMAT",
