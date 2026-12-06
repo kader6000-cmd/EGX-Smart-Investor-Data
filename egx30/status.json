@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T09:18:05.562412Z",
+ "generated_at": "2026-12-06T09:33:05.560873Z",
  "mode": "intraday",
  "source": "MUBASHER",
- "coverage": 209,
+ "coverage": 211,
  "universe": 223,
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.0239,
-  "compared": 209
+  "identical_fraction": 0.0286,
+  "compared": 210
  },
  "errors": [],
  "session_date": "2026-12-06",
