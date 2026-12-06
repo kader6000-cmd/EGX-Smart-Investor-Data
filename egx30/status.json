@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T12:48:05.854133Z",
- "mode": "intraday",
+ "generated_at": "2026-12-06T13:18:07.451710Z",
+ "mode": "close",
  "source": "MUBASHER",
  "coverage": 217,
  "universe": 223,
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.1767,
+  "identical_fraction": 0.7628,
   "compared": 215
  },
  "errors": [],
  "session_date": "2026-12-06",
- "market_status": "AUCTION"
+ "market_status": "CLOSED"
 }
