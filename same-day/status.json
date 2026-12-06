@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T14:03:06.026270Z",
+ "generated_at": "2026-12-06T21:38:47.487661Z",
  "mode": "evening",
  "data_kind": "same-day-intraday",
  "official": false,
  "source": "MAE_LIVE",
- "coverage": 227,
+ "coverage": 223,
  "universe": 241,
  "published": true,
  "refused_reason": null,
  "freshness": {
-  "identical_fraction": 0.0632,
-  "compared": 190
+  "identical_fraction": 0.0595,
+  "compared": 185
  },
  "errors": [],
  "session_date": "2026-12-06",
