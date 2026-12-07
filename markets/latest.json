@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T16:48:08.458469Z",
+ "generated_at": "2026-12-07T17:48:06.549590Z",
  "date": "2026-12-07",
  "usd_egp": 53.9225,
  "fx": {
@@ -73,37 +73,37 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3760.68,
-   "egp_per_gram": 6519.69,
-   "egp_per_oz": 202785.26,
-   "egp_per_gram_24": 6519.69,
-   "egp_per_gram_21": 5704.73,
-   "egp_per_gram_18": 4889.77
+   "usd_per_oz": 3753.37,
+   "egp_per_gram": 6507.02,
+   "egp_per_oz": 202391.1,
+   "egp_per_gram_24": 6507.02,
+   "egp_per_gram_21": 5693.64,
+   "egp_per_gram_18": 4880.27
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 44.9,
-   "egp_per_gram": 77.84,
-   "egp_per_oz": 2421.23
+   "usd_per_oz": 44.74,
+   "egp_per_gram": 77.56,
+   "egp_per_oz": 2412.44
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1362.38,
-   "egp_per_gram": 2361.89,
-   "egp_per_oz": 73462.94
+   "usd_per_oz": 1361.45,
+   "egp_per_gram": 2360.27,
+   "egp_per_oz": 73412.78
   }
  },
  "crypto": {
   "bitcoin": {
-   "usd": 47480.0,
-   "egp": 2563939.0,
-   "change_24h_pct": 1.87,
+   "usd": 47485.0,
+   "egp": 2564167.0,
+   "change_24h_pct": 2.29,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1452.35,
-   "egp": 78428.0,
-   "change_24h_pct": 0.05,
+   "usd": 1456.56,
+   "egp": 78653.0,
+   "change_24h_pct": 1.16,
    "name_ar": "إيثيريوم"
   },
   "tether": {
@@ -113,21 +113,21 @@
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 450.37,
-   "egp": 24320.0,
-   "change_24h_pct": -2.09,
+   "usd": 451.06,
+   "egp": 24357.0,
+   "change_24h_pct": -1.52,
    "name_ar": "بينانس كوين"
   },
   "solana": {
-   "usd": 60.28,
-   "egp": 3254.98,
-   "change_24h_pct": -3.44,
+   "usd": 60.31,
+   "egp": 3256.47,
+   "change_24h_pct": -2.48,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.7902,
-   "egp": 42.67,
-   "change_24h_pct": 1.14,
+   "usd": 0.7904,
+   "egp": 42.68,
+   "change_24h_pct": 2.25,
    "name_ar": "ريبل"
   }
  },
