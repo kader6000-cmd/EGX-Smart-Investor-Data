@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T20:41:31.208421Z",
- "mode": "intraday",
+ "generated_at": "2026-12-08T02:58:01.303806Z",
+ "mode": "close",
  "source": "MAE_LIVE",
  "coverage": 217,
  "universe": 223,
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.7264,
-  "compared": 212
+  "identical_fraction": 0.7302,
+  "compared": 215
  },
  "errors": [],
  "session_date": "2026-12-07",
- "market_status": "CLOSED"
+ "market_status": "PRE_OPEN"
 }
