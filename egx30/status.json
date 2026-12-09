@@ -1,15 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T13:18:08.228078Z",
- "mode": "close",
- "source": "MUBASHER",
+ "generated_at": "2026-12-09T16:33:05.748278Z",
+ "mode": "reconcile",
+ "source": "EGX_BFF",
  "coverage": 211,
  "universe": 223,
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.8146,
-  "compared": 205
+  "identical_fraction": 0.6575,
+  "compared": 219
  },
  "errors": [],
  "session_date": "2026-12-09",
