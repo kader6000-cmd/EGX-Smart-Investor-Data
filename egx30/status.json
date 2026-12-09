@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T12:18:08.431204Z",
+ "generated_at": "2026-12-09T12:33:06.722269Z",
  "mode": "intraday",
  "source": "MUBASHER",
  "coverage": 211,
@@ -8,10 +8,10 @@
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.0784,
-  "compared": 204
+  "identical_fraction": 0.0585,
+  "compared": 205
  },
  "errors": [],
  "session_date": "2026-12-09",
- "market_status": "OPEN"
+ "market_status": "AUCTION"
 }
