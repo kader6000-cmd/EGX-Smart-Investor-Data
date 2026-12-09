@@ -1,20 +1,20 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T14:03:08.621538Z",
+ "generated_at": "2026-12-09T14:03:05.392477Z",
  "mode": "evening",
  "data_kind": "same-day-intraday",
  "official": false,
  "source": "MAE_LIVE",
- "coverage": 230,
+ "coverage": 232,
  "universe": 241,
  "published": true,
  "refused_reason": null,
  "freshness": {
-  "identical_fraction": 0.0529,
-  "compared": 208
+  "identical_fraction": 0.0603,
+  "compared": 199
  },
  "errors": [],
- "session_date": "2026-12-08",
- "prev_official_session_date": "2026-12-07",
+ "session_date": "2026-12-09",
+ "prev_official_session_date": "2026-12-08",
  "market_status": "CLOSED"
 }
