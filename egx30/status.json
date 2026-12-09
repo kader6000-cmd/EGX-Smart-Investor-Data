@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T19:27:34.250972Z",
- "mode": "intraday",
+ "generated_at": "2026-12-09T00:04:11.125320Z",
+ "mode": "close",
  "source": "EGX_BFF",
  "coverage": 215,
  "universe": 223,
@@ -15,5 +15,5 @@
   "MAE_LIVE: stale"
  ],
  "session_date": "2026-12-08",
- "market_status": "CLOSED"
+ "market_status": "PRE_OPEN"
 }
