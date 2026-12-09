@@ -1,17 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T16:33:05.748278Z",
- "mode": "reconcile",
+ "generated_at": "2026-12-09T22:18:20.349872Z",
+ "mode": "intraday",
  "source": "EGX_BFF",
  "coverage": 211,
  "universe": 223,
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.6575,
-  "compared": 219
+  "identical_fraction": 0.7222,
+  "compared": 216
  },
- "errors": [],
+ "errors": [
+  "MAE_LIVE: stale"
+ ],
  "session_date": "2026-12-09",
- "market_status": "CLOSED"
+ "market_status": "PRE_OPEN"
 }
