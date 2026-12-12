@@ -1,85 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T12:32:38.979535+00:00",
-  "cohort_date": "2026-12-07",
+  "generated_at": "2026-12-12T08:06:04.365727+00:00",
+  "cohort_date": "2026-12-10",
   "criteria_ar": "اتجاه صاعد آخر أسبوعين + نمو أرباح موجب + مضاعف ربحية 8 أو أقل + فحص الأصول والالتزامات",
   "disclaimer_ar": "مرشحين للمتابعة حسب قواعد الفرز، مش توصية شراء — القائمة بتتجدد أسبوعياً وكل مجموعة بتتراجع بالأرقام.",
   "picks": [
     {
-      "ticker": "EMFD",
-      "isin": "EGS673Y1C015",
-      "name_ar": "إعمار مصر للتنمية",
-      "sector_ar": "عقارات",
-      "entry_price": 12.83,
-      "entry_date": "2026-12-07",
-      "pe_ratio": 6.03,
-      "yoy_growth_pct": 88.1,
-      "trend_return_pct": 5.33,
-      "trend_sessions": 10,
-      "liabilities_to_assets": null,
-      "warnings": [
-        "balance_sheet_unverified"
-      ]
-    },
-    {
-      "ticker": "MAAL",
-      "isin": "EGS739Z1C016",
-      "name_ar": "مرسيليا المصرية الخليجية للاستثمار العقارى",
-      "sector_ar": "عقارات",
-      "entry_price": 6.27,
-      "entry_date": "2026-12-07",
-      "pe_ratio": 5.97,
-      "yoy_growth_pct": 261.8,
-      "trend_return_pct": 5.05,
-      "trend_sessions": 10,
-      "liabilities_to_assets": null,
-      "warnings": [
-        "balance_sheet_unverified"
-      ]
-    },
-    {
-      "ticker": "MFPC",
-      "isin": "EGS39061C014",
-      "name_ar": "مصر لإنتاج الأسمدة - موبكو",
-      "sector_ar": "موارد أساسية",
-      "entry_price": 38.0,
-      "entry_date": "2026-12-07",
-      "pe_ratio": 6.73,
-      "yoy_growth_pct": 55.9,
-      "trend_return_pct": 3.8,
-      "trend_sessions": 9,
-      "liabilities_to_assets": null,
-      "warnings": [
-        "balance_sheet_unverified"
-      ]
-    },
-    {
-      "ticker": "ADIB",
-      "isin": "EGS60111C019",
-      "name_ar": "مصرف أبو ظبي الأسلامي- مصر",
+      "ticker": "FAIT",
+      "isin": "EGS60321C014",
+      "name_ar": "بنك فيصل الاسلامي المصرية بالجنية",
       "sector_ar": "بنوك",
-      "entry_price": 48.47,
-      "entry_date": "2026-12-07",
-      "pe_ratio": 4.84,
-      "yoy_growth_pct": 22.7,
-      "trend_return_pct": 3.36,
-      "trend_sessions": 10,
-      "liabilities_to_assets": null,
-      "warnings": [
-        "balance_sheet_unverified"
-      ]
-    },
-    {
-      "ticker": "CIEB",
-      "isin": "EGS60041C018",
-      "name_ar": "بنك كريدي اجريكول مصر",
-      "sector_ar": "بنوك",
-      "entry_price": 23.8,
-      "entry_date": "2026-12-07",
-      "pe_ratio": 4.09,
-      "yoy_growth_pct": 6.2,
-      "trend_return_pct": 2.16,
-      "trend_sessions": 10,
+      "entry_price": 48.2,
+      "entry_date": "2026-12-10",
+      "pe_ratio": 1.09,
+      "yoy_growth_pct": 203.5,
+      "trend_return_pct": 5.13,
+      "trend_sessions": 13,
       "liabilities_to_assets": null,
       "warnings": [
         "balance_sheet_unverified"
@@ -90,12 +26,12 @@
       "isin": "EGS3G111C015",
       "name_ar": "العربية للصناعات الهندسية",
       "sector_ar": "خدمات و منتجات صناعية وسيارات",
-      "entry_price": 2.07,
-      "entry_date": "2026-12-07",
-      "pe_ratio": 6.08,
+      "entry_price": 2.05,
+      "entry_date": "2026-12-10",
+      "pe_ratio": 6.02,
       "yoy_growth_pct": 679.0,
       "trend_return_pct": 1.99,
-      "trend_sessions": 10,
+      "trend_sessions": 13,
       "liabilities_to_assets": null,
       "warnings": [
         "balance_sheet_unverified",
@@ -103,35 +39,35 @@
       ]
     },
     {
-      "ticker": "ARCC",
-      "isin": "EGS3C0O1C016",
-      "name_ar": "العربية للاسمنت",
-      "sector_ar": "مواد البناء",
-      "entry_price": 67.48,
-      "entry_date": "2026-12-07",
-      "pe_ratio": 6.25,
-      "yoy_growth_pct": 20.2,
-      "trend_return_pct": 0.43,
-      "trend_sessions": 10,
+      "ticker": "CIEB",
+      "isin": "EGS60041C018",
+      "name_ar": "بنك كريدي اجريكول مصر",
+      "sector_ar": "بنوك",
+      "entry_price": 23.53,
+      "entry_date": "2026-12-10",
+      "pe_ratio": 4.05,
+      "yoy_growth_pct": 6.2,
+      "trend_return_pct": 1.42,
+      "trend_sessions": 13,
       "liabilities_to_assets": null,
       "warnings": [
         "balance_sheet_unverified"
       ]
     },
     {
-      "ticker": "COMI",
-      "isin": "EGS60121C018",
-      "name_ar": "البنك التجاري الدولي -مصر (سى اى بى )",
-      "sector_ar": "بنوك",
-      "entry_price": 126.75,
-      "entry_date": "2026-12-07",
-      "pe_ratio": 5.14,
-      "yoy_growth_pct": 1.2,
-      "trend_return_pct": 0.33,
-      "trend_sessions": 10,
-      "liabilities_to_assets": 0.86,
+      "ticker": "GSSC",
+      "isin": "EGS30441C017",
+      "name_ar": "العامة للصوامع والتخزين",
+      "sector_ar": "أغذية و مشروبات و تبغ",
+      "entry_price": 231.39,
+      "entry_date": "2026-12-10",
+      "pe_ratio": 5.64,
+      "yoy_growth_pct": 35.3,
+      "trend_return_pct": 1.2,
+      "trend_sessions": 13,
+      "liabilities_to_assets": null,
       "warnings": [
-        "high_liabilities_ratio"
+        "balance_sheet_unverified"
       ]
     }
   ]
