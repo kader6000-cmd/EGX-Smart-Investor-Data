@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T13:18:06.738878Z",
+ "generated_at": "2026-12-14T13:48:06.504526Z",
  "market_status": "CLOSED",
  "current_session_date": "2026-12-14",
  "last_official_session_date": "2026-12-14",
- "source": "MUBASHER",
+ "source": "MAE_LIVE",
  "quotes": [
   {
    "symbol": "AALR",
@@ -387,6 +387,25 @@
    "prev_close": "16.02"
   },
   {
+   "symbol": "AMII",
+   "isin": "EGS3E1E1C013",
+   "price": "8.79",
+   "price_money4": 87900,
+   "open": "9.4",
+   "high": "9.4",
+   "low": "8.7",
+   "volume": 5363853,
+   "value_egp": null,
+   "session_date": "2026-12-13",
+   "as_of": "2026-12-13T12:15:00Z",
+   "source": "MAE_LIVE",
+   "price_type": "DELAYED",
+   "close_basis": "LAST_TRADE",
+   "measured_lag_sec": 91986,
+   "change_pct": null,
+   "prev_close": null
+  },
+  {
    "symbol": "AMOC",
    "isin": "EGS380P1C010",
    "price": "10.77",
@@ -632,6 +651,25 @@
    "measured_lag_sec": 0,
    "change_pct": -8.61244019138756,
    "prev_close": "4.18"
+  },
+  {
+   "symbol": "BQDC",
+   "isin": "EGS600K1C019",
+   "price": "5.1",
+   "price_money4": 51000,
+   "open": "5.15",
+   "high": "5.17",
+   "low": "5.01",
+   "volume": 5751190,
+   "value_egp": null,
+   "session_date": "2026-12-13",
+   "as_of": "2026-12-13T12:15:00Z",
+   "source": "MAE_LIVE",
+   "price_type": "DELAYED",
+   "close_basis": "LAST_TRADE",
+   "measured_lag_sec": 91986,
+   "change_pct": null,
+   "prev_close": null
   },
   {
    "symbol": "BTFH",
@@ -1508,6 +1546,25 @@
    "prev_close": "1.51"
   },
   {
+   "symbol": "ELNA",
+   "isin": "EGS300L1C011",
+   "price": "39.22",
+   "price_money4": 392200,
+   "open": "39.22",
+   "high": "39.22",
+   "low": "39.22",
+   "volume": 7,
+   "value_egp": null,
+   "session_date": "2026-12-09",
+   "as_of": "2026-12-09T09:30:00Z",
+   "source": "MAE_LIVE",
+   "price_type": "DELAYED",
+   "close_basis": "LAST_TRADE",
+   "measured_lag_sec": 447486,
+   "change_pct": null,
+   "prev_close": null
+  },
+  {
    "symbol": "ELSH",
    "isin": "EGS65091C018",
    "price": "10.14",
@@ -1888,6 +1945,25 @@
    "prev_close": "1.59"
   },
   {
+   "symbol": "GOUR",
+   "isin": "EGS540S1C014",
+   "price": "12.58",
+   "price_money4": 125800,
+   "open": "13.5",
+   "high": "13.5",
+   "low": "12.32",
+   "volume": 1605543,
+   "value_egp": null,
+   "session_date": "2026-12-13",
+   "as_of": "2026-12-13T12:15:00Z",
+   "source": "MAE_LIVE",
+   "price_type": "DELAYED",
+   "close_basis": "LAST_TRADE",
+   "measured_lag_sec": 91986,
+   "change_pct": null,
+   "prev_close": null
+  },
+  {
    "symbol": "GPIM",
    "isin": "EGS213S1C010",
    "price": "1.58",
@@ -1979,6 +2055,25 @@
    "price_type": "OFFICIAL_CLOSE",
    "close_basis": "LAST_TRADE",
    "measured_lag_sec": 0,
+   "change_pct": null,
+   "prev_close": null
+  },
+  {
+   "symbol": "HALN",
+   "isin": "EGS59231C018",
+   "price": "19.35",
+   "price_money4": 193500,
+   "open": "19.54",
+   "high": "19.79",
+   "low": "19.01",
+   "volume": 707390,
+   "value_egp": null,
+   "session_date": "2026-12-13",
+   "as_of": "2026-12-13T12:15:00Z",
+   "source": "MAE_LIVE",
+   "price_type": "DELAYED",
+   "close_basis": "LAST_TRADE",
+   "measured_lag_sec": 91986,
    "change_pct": null,
    "prev_close": null
   },
