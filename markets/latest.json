@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T01:48:07.115394Z",
+ "generated_at": "2026-12-14T02:48:05.963567Z",
  "date": "2026-12-14",
  "usd_egp": 54.0918,
  "fx": {
@@ -73,61 +73,61 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3722.45,
-   "egp_per_gram": 6473.68,
-   "egp_per_oz": 201354.02,
-   "egp_per_gram_24": 6473.68,
-   "egp_per_gram_21": 5664.47,
-   "egp_per_gram_18": 4855.26
+   "usd_per_oz": 3716.28,
+   "egp_per_gram": 6462.95,
+   "egp_per_oz": 201020.28,
+   "egp_per_gram_24": 6462.95,
+   "egp_per_gram_21": 5655.08,
+   "egp_per_gram_18": 4847.21
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 43.62,
-   "egp_per_gram": 75.86,
-   "egp_per_oz": 2359.54
+   "usd_per_oz": 43.59,
+   "egp_per_gram": 75.8,
+   "egp_per_oz": 2357.75
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1304.26,
-   "egp_per_gram": 2268.23,
-   "egp_per_oz": 70549.77
+   "usd_per_oz": 1301.45,
+   "egp_per_gram": 2263.34,
+   "egp_per_oz": 70397.77
   }
  },
  "crypto": {
   "bitcoin": {
-   "usd": 47472.0,
-   "egp": 2582615.0,
-   "change_24h_pct": -0.71,
+   "usd": 47758.0,
+   "egp": 2597830.0,
+   "change_24h_pct": -0.31,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1468.17,
-   "egp": 79873.0,
-   "change_24h_pct": 0.2,
+   "usd": 1482.09,
+   "egp": 80620.0,
+   "change_24h_pct": 0.92,
    "name_ar": "إيثيريوم"
   },
   "tether": {
    "usd": 0.9995,
-   "egp": 54.38,
+   "egp": 54.37,
    "change_24h_pct": -0.02,
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 448.76,
-   "egp": 24414.0,
+   "usd": 450.28,
+   "egp": 24493.0,
    "change_24h_pct": -0.6,
    "name_ar": "بينانس كوين"
   },
   "solana": {
-   "usd": 57.39,
-   "egp": 3122.29,
-   "change_24h_pct": 0.06,
+   "usd": 57.77,
+   "egp": 3142.66,
+   "change_24h_pct": 0.27,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.7849,
-   "egp": 42.7,
-   "change_24h_pct": 0.41,
+   "usd": 0.7898,
+   "egp": 42.96,
+   "change_24h_pct": 1.06,
    "name_ar": "ريبل"
   }
  },
