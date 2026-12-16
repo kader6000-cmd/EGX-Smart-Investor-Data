@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T14:03:06.276745Z",
+ "generated_at": "2026-12-16T14:03:15.680229Z",
  "mode": "evening",
  "data_kind": "same-day-intraday",
  "official": false,
@@ -10,11 +10,11 @@
  "published": true,
  "refused_reason": null,
  "freshness": {
-  "identical_fraction": 0.0521,
-  "compared": 192
+  "identical_fraction": 0.0053,
+  "compared": 188
  },
  "errors": [],
- "session_date": "2026-12-15",
- "prev_official_session_date": "2026-12-14",
+ "session_date": "2026-12-16",
+ "prev_official_session_date": "2026-12-15",
  "market_status": "CLOSED"
 }
