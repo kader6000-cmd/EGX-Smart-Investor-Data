@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T11:48:07.775440Z",
+ "generated_at": "2026-12-16T11:55:11.965366Z",
  "date": "2026-12-16",
  "usd_egp": 54.2436,
  "fx": {
@@ -73,37 +73,37 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3657.92,
-   "egp_per_gram": 6379.31,
-   "egp_per_oz": 198418.75,
-   "egp_per_gram_24": 6379.31,
-   "egp_per_gram_21": 5581.9,
-   "egp_per_gram_18": 4784.48
+   "usd_per_oz": 3657.14,
+   "egp_per_gram": 6377.95,
+   "egp_per_oz": 198376.43,
+   "egp_per_gram_24": 6377.95,
+   "egp_per_gram_21": 5580.71,
+   "egp_per_gram_18": 4783.46
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 42.12,
-   "egp_per_gram": 73.46,
-   "egp_per_oz": 2284.93
+   "usd_per_oz": 42.07,
+   "egp_per_gram": 73.37,
+   "egp_per_oz": 2282.14
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1290.89,
-   "egp_per_gram": 2251.27,
-   "egp_per_oz": 70022.52
+   "usd_per_oz": 1288.95,
+   "egp_per_gram": 2247.89,
+   "egp_per_oz": 69917.29
   }
  },
  "crypto": {
   "bitcoin": {
-   "usd": 43897.0,
-   "egp": 2380995.0,
-   "change_24h_pct": -3.27,
+   "usd": 43921.0,
+   "egp": 2382530.0,
+   "change_24h_pct": -3.11,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1373.72,
-   "egp": 74511.0,
-   "change_24h_pct": -0.87,
+   "usd": 1373.84,
+   "egp": 74525.0,
+   "change_24h_pct": -0.84,
    "name_ar": "إيثيريوم"
   },
   "tether": {
@@ -113,21 +113,21 @@
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 427.0,
-   "egp": 23161.0,
-   "change_24h_pct": -0.55,
+   "usd": 426.73,
+   "egp": 23148.0,
+   "change_24h_pct": -0.44,
    "name_ar": "بينانس كوين"
   },
   "solana": {
-   "usd": 55.37,
-   "egp": 3003.19,
-   "change_24h_pct": -0.73,
+   "usd": 55.31,
+   "egp": 3000.29,
+   "change_24h_pct": -0.66,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.7358,
-   "egp": 39.91,
-   "change_24h_pct": -1.96,
+   "usd": 0.736,
+   "egp": 39.92,
+   "change_24h_pct": -1.88,
    "name_ar": "ريبل"
   }
  },
