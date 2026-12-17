@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T08:48:09.201470Z",
+ "generated_at": "2026-12-17T08:49:56.718366Z",
  "date": "2026-12-17",
  "usd_egp": 54.2019,
  "fx": {
@@ -73,61 +73,61 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3676.25,
-   "egp_per_gram": 6406.34,
-   "egp_per_oz": 199259.73,
-   "egp_per_gram_24": 6406.34,
-   "egp_per_gram_21": 5605.55,
-   "egp_per_gram_18": 4804.76
+   "usd_per_oz": 3679.74,
+   "egp_per_gram": 6412.43,
+   "egp_per_oz": 199448.9,
+   "egp_per_gram_24": 6412.43,
+   "egp_per_gram_21": 5610.88,
+   "egp_per_gram_18": 4809.32
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 43.14,
-   "egp_per_gram": 75.17,
-   "egp_per_oz": 2338.03
+   "usd_per_oz": 43.12,
+   "egp_per_gram": 75.15,
+   "egp_per_oz": 2337.38
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1313.87,
-   "egp_per_gram": 2289.59,
-   "egp_per_oz": 71214.25
+   "usd_per_oz": 1313.45,
+   "egp_per_gram": 2288.86,
+   "egp_per_oz": 71191.48
   }
  },
  "crypto": {
   "bitcoin": {
-   "usd": 45210.0,
-   "egp": 2455384.0,
-   "change_24h_pct": 2.03,
+   "usd": 45182.0,
+   "egp": 2453874.0,
+   "change_24h_pct": 1.84,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1408.79,
-   "egp": 76512.0,
-   "change_24h_pct": 1.95,
+   "usd": 1408.22,
+   "egp": 76481.0,
+   "change_24h_pct": 1.81,
    "name_ar": "إيثيريوم"
   },
   "tether": {
-   "usd": 0.9991,
-   "egp": 54.26,
+   "usd": 0.9992,
+   "egp": 54.27,
    "change_24h_pct": 0.02,
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 433.99,
-   "egp": 23570.0,
-   "change_24h_pct": 1.13,
+   "usd": 434.14,
+   "egp": 23578.0,
+   "change_24h_pct": 1.01,
    "name_ar": "بينانس كوين"
   },
   "solana": {
-   "usd": 56.39,
-   "egp": 3062.63,
-   "change_24h_pct": 1.52,
+   "usd": 56.34,
+   "egp": 3059.71,
+   "change_24h_pct": 1.36,
    "name_ar": "سولانا"
   },
   "ripple": {
    "usd": 0.7572,
    "egp": 41.12,
-   "change_24h_pct": 2.11,
+   "change_24h_pct": 2.09,
    "name_ar": "ريبل"
   }
  },
