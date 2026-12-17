@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T20:47:05.364000Z",
+ "generated_at": "2026-12-17T21:47:04.762000Z",
  "date": "2026-12-17",
  "usd_egp": 54.2019,
  "fx": {
@@ -73,30 +73,24 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3708.95,
-   "egp_per_gram": 6463.33,
-   "egp_per_oz": 201032.13,
-   "egp_per_gram_24": 6463.33,
-   "egp_per_gram_21": 5655.41,
-   "egp_per_gram_18": 4847.5
-  },
-  "silver": {
-   "name_ar": "الفضة",
-   "usd_per_oz": 43.61,
-   "egp_per_gram": 76,
-   "egp_per_oz": 2363.93
+   "usd_per_oz": 3694.65,
+   "egp_per_gram": 6438.41,
+   "egp_per_oz": 200257.04,
+   "egp_per_gram_24": 6438.41,
+   "egp_per_gram_21": 5633.61,
+   "egp_per_gram_18": 4828.81
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1332.98,
-   "egp_per_gram": 2322.89,
-   "egp_per_oz": 72250.05
+   "usd_per_oz": 1327.53,
+   "egp_per_gram": 2313.39,
+   "egp_per_oz": 71954.65
   }
  },
  "crypto": null,
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "ok",
+  "metals": "partial: missing silver",
   "crypto": "failed: HTTP 429 from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,tether,binancecoin,solana,ripple&vs_currencies=usd,egp&include_24hr_change=true"
  }
 }
