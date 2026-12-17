@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T03:48:10.263773Z",
+ "generated_at": "2026-12-17T04:48:06.814942Z",
  "date": "2026-12-17",
  "usd_egp": 54.2019,
  "fx": {
@@ -73,61 +73,61 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3678.02,
-   "egp_per_gram": 6409.43,
-   "egp_per_oz": 199355.67,
-   "egp_per_gram_24": 6409.43,
-   "egp_per_gram_21": 5608.25,
-   "egp_per_gram_18": 4807.07
+   "usd_per_oz": 3679.76,
+   "egp_per_gram": 6412.46,
+   "egp_per_oz": 199449.98,
+   "egp_per_gram_24": 6412.46,
+   "egp_per_gram_21": 5610.9,
+   "egp_per_gram_18": 4809.35
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 42.83,
-   "egp_per_gram": 74.63,
-   "egp_per_oz": 2321.22
+   "usd_per_oz": 42.95,
+   "egp_per_gram": 74.84,
+   "egp_per_oz": 2327.86
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1311.12,
-   "egp_per_gram": 2284.8,
-   "egp_per_oz": 71065.19
+   "usd_per_oz": 1314.57,
+   "egp_per_gram": 2290.81,
+   "egp_per_oz": 71252.19
   }
  },
  "crypto": {
   "bitcoin": {
-   "usd": 45092.0,
-   "egp": 2443905.0,
-   "change_24h_pct": 0.76,
+   "usd": 45005.0,
+   "egp": 2438791.0,
+   "change_24h_pct": 0.18,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1397.53,
-   "egp": 75744.0,
-   "change_24h_pct": -0.17,
+   "usd": 1396.85,
+   "egp": 75695.0,
+   "change_24h_pct": -0.59,
    "name_ar": "إيثيريوم"
   },
   "tether": {
    "usd": 0.9991,
-   "egp": 54.15,
+   "egp": 54.14,
    "change_24h_pct": 0.01,
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 433.39,
-   "egp": 23489.0,
-   "change_24h_pct": -0.14,
+   "usd": 433.88,
+   "egp": 23512.0,
+   "change_24h_pct": 0.07,
    "name_ar": "بينانس كوين"
   },
   "solana": {
-   "usd": 55.51,
-   "egp": 3008.77,
-   "change_24h_pct": -0.54,
+   "usd": 55.53,
+   "egp": 3008.95,
+   "change_24h_pct": -0.57,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.7432,
-   "egp": 40.28,
-   "change_24h_pct": -0.14,
+   "usd": 0.7441,
+   "egp": 40.32,
+   "change_24h_pct": -0.12,
    "name_ar": "ريبل"
   }
  },
