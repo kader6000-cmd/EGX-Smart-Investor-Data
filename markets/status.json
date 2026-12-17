@@ -1,13 +1,15 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T16:48:11.458597Z",
+ "generated_at": "2026-12-17T18:12:06.265000Z",
  "date": "2026-12-17",
  "published": true,
  "usd_egp_source": "er-api",
  "sources": {
   "fx": "ok (frankfurter+er-api)",
   "metals": "ok",
-  "crypto": "ok"
+  "crypto": "failed: HTTP 429 from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,tether,binancecoin,solana,ripple&vs_currencies=usd,egp&include_24hr_change=true"
  },
- "errors": {}
+ "errors": {
+  "coingecko": "HTTP 429 from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,tether,binancecoin,solana,ripple&vs_currencies=usd,egp&include_24hr_change=true"
+ }
 }
