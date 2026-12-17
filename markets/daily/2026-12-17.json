@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T18:12:06.265000Z",
+ "generated_at": "2026-12-17T18:47:04.717000Z",
  "date": "2026-12-17",
  "usd_egp": 54.2019,
  "fx": {
@@ -73,24 +73,24 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3711.84,
-   "egp_per_gram": 6468.36,
-   "egp_per_oz": 201188.79,
-   "egp_per_gram_24": 6468.36,
-   "egp_per_gram_21": 5659.82,
-   "egp_per_gram_18": 4851.27
+   "usd_per_oz": 3703.67,
+   "egp_per_gram": 6454.13,
+   "egp_per_oz": 200745.95,
+   "egp_per_gram_24": 6454.13,
+   "egp_per_gram_21": 5647.36,
+   "egp_per_gram_18": 4840.6
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 43.63,
-   "egp_per_gram": 76.04,
-   "egp_per_oz": 2365.07
+   "usd_per_oz": 43.4,
+   "egp_per_gram": 75.64,
+   "egp_per_oz": 2352.55
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1332.92,
-   "egp_per_gram": 2322.79,
-   "egp_per_oz": 72246.8
+   "usd_per_oz": 1328.15,
+   "egp_per_gram": 2314.47,
+   "egp_per_oz": 71988.25
   }
  },
  "crypto": null,
