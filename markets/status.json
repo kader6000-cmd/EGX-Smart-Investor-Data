@@ -1,16 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T19:47:04.677000Z",
+ "generated_at": "2026-12-18T20:47:04.723000Z",
  "date": "2026-12-18",
  "published": true,
  "usd_egp_source": "er-api",
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "ok",
+  "metals": "partial: missing gold, platinum",
   "gold_local": "ok (iSagha)",
   "crypto": "failed: HTTP 429 from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,tether,binancecoin,solana,ripple&vs_currencies=usd,egp&include_24hr_change=true"
  },
  "errors": {
+  "metals": "HTTP 521 from https://api.gold-api.com/price/XAU",
   "coingecko": "HTTP 429 from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,tether,binancecoin,solana,ripple&vs_currencies=usd,egp&include_24hr_change=true"
  }
 }
