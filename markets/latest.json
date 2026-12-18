@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T21:47:04.706000Z",
+ "generated_at": "2026-12-18T22:47:04.752000Z",
  "date": "2026-12-18",
  "usd_egp": 54.1569,
  "fx": {
@@ -70,11 +70,42 @@
    "name_ar": "الدينار الأردني"
   }
  },
- "metals": null,
+ "metals": {
+  "gold": {
+   "name_ar": "الذهب",
+   "usd_per_oz": 3657.75,
+   "egp_per_gram": 6645.75,
+   "egp_per_oz": 206706.09,
+   "egp_per_gram_24_global": 6368.81,
+   "egp_per_gram_21_global": 5572.71,
+   "egp_per_gram_18_global": 4776.61,
+   "price_basis": "local",
+   "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
+   "price_updated_text": "18 ديسمبر 2026 - 11:58 م",
+   "egp_per_gram_24": 6645.75,
+   "egp_per_gram_21": 5815,
+   "egp_per_gram_18": 4984.25,
+   "egp_per_gram_24_buy": 6588.5,
+   "egp_per_gram_21_buy": 5765,
+   "egp_per_gram_18_buy": 4941.5
+  },
+  "silver": {
+   "name_ar": "الفضة",
+   "usd_per_oz": 42.91,
+   "egp_per_gram": 74.71,
+   "egp_per_oz": 2323.68
+  },
+  "platinum": {
+   "name_ar": "البلاتين",
+   "usd_per_oz": 1326.35,
+   "egp_per_gram": 2309.42,
+   "egp_per_oz": 71831
+  }
+ },
  "crypto": null,
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "failed: no metal prices",
+  "metals": "ok",
   "gold_local": "ok (iSagha)",
   "crypto": "failed: HTTP 429 from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,tether,binancecoin,solana,ripple&vs_currencies=usd,egp&include_24hr_change=true"
  }
