@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T20:47:04.723000Z",
+ "generated_at": "2026-12-18T21:47:04.706000Z",
  "date": "2026-12-18",
  "published": true,
  "usd_egp_source": "er-api",
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing gold, platinum",
+  "metals": "failed: no metal prices",
   "gold_local": "ok (iSagha)",
   "crypto": "failed: HTTP 429 from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,tether,binancecoin,solana,ripple&vs_currencies=usd,egp&include_24hr_change=true"
  },
