@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T20:47:04.723000Z",
+ "generated_at": "2026-12-18T21:47:04.706000Z",
  "date": "2026-12-18",
  "usd_egp": 54.1569,
  "fx": {
@@ -10,27 +10,27 @@
    "name_ar": "الدولار الأمريكي"
   },
   "EUR": {
-   "egp": 58.0074,
+   "egp": 57.9696,
    "code": "EUR",
    "name_ar": "اليورو"
   },
   "GBP": {
-   "egp": 69.1818,
+   "egp": 69.3022,
    "code": "GBP",
    "name_ar": "الجنيه الإسترليني"
   },
   "CHF": {
-   "egp": 62.3604,
+   "egp": 62.3798,
    "code": "CHF",
    "name_ar": "الفرنك السويسري"
   },
   "JPY": {
-   "egp": 0.336,
+   "egp": 0.3353,
    "code": "JPY",
    "name_ar": "الين الياباني"
   },
   "CNY": {
-   "egp": 8.077,
+   "egp": 8.0785,
    "code": "CNY",
    "name_ar": "اليوان الصيني"
   },
@@ -70,18 +70,11 @@
    "name_ar": "الدينار الأردني"
   }
  },
- "metals": {
-  "silver": {
-   "name_ar": "الفضة",
-   "usd_per_oz": 42.83,
-   "egp_per_gram": 74.58,
-   "egp_per_oz": 2319.78
-  }
- },
+ "metals": null,
  "crypto": null,
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing gold, platinum",
+  "metals": "failed: no metal prices",
   "gold_local": "ok (iSagha)",
   "crypto": "failed: HTTP 429 from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,tether,binancecoin,solana,ripple&vs_currencies=usd,egp&include_24hr_change=true"
  }
