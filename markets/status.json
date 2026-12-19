@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T16:47:04.742000Z",
+ "generated_at": "2026-12-19T17:47:04.696000Z",
  "date": "2026-12-19",
  "published": true,
  "usd_egp_source": "er-api",
@@ -12,6 +12,6 @@
  },
  "errors": {
   "okx": "HTTP 429 from https://www.okx.com/api/v5/market/ticker?instId=BNB-USDT",
-  "coinbase": "HTTP 503 from https://api.exchange.coinbase.com/products/BNB-USD/stats"
+  "coinbase": "HTTP 429 from https://api.exchange.coinbase.com/products/BNB-USD/stats"
  }
 }
