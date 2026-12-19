@@ -1,26 +1,26 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T23:47:04.735000Z",
- "date": "2026-12-18",
- "usd_egp": 54.1569,
+ "generated_at": "2026-12-19T00:47:04.604000Z",
+ "date": "2026-12-19",
+ "usd_egp": 54.1451,
  "fx": {
   "USD": {
-   "egp": 54.1569,
+   "egp": 54.1451,
    "code": "USD",
    "name_ar": "الدولار الأمريكي"
   },
   "EUR": {
-   "egp": 57.9696,
+   "egp": 57.9569,
    "code": "EUR",
    "name_ar": "اليورو"
   },
   "GBP": {
-   "egp": 69.3022,
+   "egp": 69.2871,
    "code": "GBP",
    "name_ar": "الجنيه الإسترليني"
   },
   "CHF": {
-   "egp": 62.3798,
+   "egp": 62.3662,
    "code": "CHF",
    "name_ar": "الفرنك السويسري"
   },
@@ -30,42 +30,42 @@
    "name_ar": "الين الياباني"
   },
   "CNY": {
-   "egp": 8.0785,
+   "egp": 8.0768,
    "code": "CNY",
    "name_ar": "اليوان الصيني"
   },
   "SAR": {
-   "egp": 14.4418,
+   "egp": 14.4387,
    "code": "SAR",
    "name_ar": "الريال السعودي"
   },
   "AED": {
-   "egp": 14.7466,
+   "egp": 14.7434,
    "code": "AED",
    "name_ar": "الدرهم الإماراتي"
   },
   "KWD": {
-   "egp": 173.675,
+   "egp": 173.3098,
    "code": "KWD",
    "name_ar": "الدينار الكويتي"
   },
   "QAR": {
-   "egp": 14.8783,
+   "egp": 14.875,
    "code": "QAR",
    "name_ar": "الريال القطري"
   },
   "BHD": {
-   "egp": 144.0343,
+   "egp": 144.0029,
    "code": "BHD",
    "name_ar": "الدينار البحريني"
   },
   "OMR": {
-   "egp": 140.8513,
+   "egp": 140.8206,
    "code": "OMR",
    "name_ar": "الريال العماني"
   },
   "JOD": {
-   "egp": 76.3849,
+   "egp": 76.3683,
    "code": "JOD",
    "name_ar": "الدينار الأردني"
   }
@@ -76,9 +76,9 @@
    "usd_per_oz": 3657.75,
    "egp_per_gram": 6645.75,
    "egp_per_oz": 206706.09,
-   "egp_per_gram_24_global": 6368.81,
-   "egp_per_gram_21_global": 5572.71,
-   "egp_per_gram_18_global": 4776.61,
+   "egp_per_gram_24_global": 6367.43,
+   "egp_per_gram_21_global": 5571.5,
+   "egp_per_gram_18_global": 4775.57,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": "18 ديسمبر 2026 - 11:58 م",
@@ -92,14 +92,14 @@
   "silver": {
    "name_ar": "الفضة",
    "usd_per_oz": 42.91,
-   "egp_per_gram": 74.71,
-   "egp_per_oz": 2323.68
+   "egp_per_gram": 74.69,
+   "egp_per_oz": 2323.18
   },
   "platinum": {
    "name_ar": "البلاتين",
    "usd_per_oz": 1326.35,
-   "egp_per_gram": 2309.42,
-   "egp_per_oz": 71831
+   "egp_per_gram": 2308.92,
+   "egp_per_oz": 71815.35
   }
  },
  "crypto": null,
