@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T13:47:05.303000Z",
+ "generated_at": "2026-12-19T14:00:12.636000Z",
  "date": "2026-12-19",
  "usd_egp": 54.1451,
  "fx": {
@@ -102,11 +102,48 @@
    "egp_per_oz": 71815.35
   }
  },
- "crypto": null,
+ "crypto": {
+  "bitcoin": {
+   "usd": 47197.7,
+   "change_24h_pct": 3.28,
+   "egp": 2555524.19,
+   "name_ar": "بيتكوين"
+  },
+  "ethereum": {
+   "usd": 1558.67,
+   "change_24h_pct": 2.91,
+   "egp": 84394.34,
+   "name_ar": "إيثيريوم"
+  },
+  "tether": {
+   "usd": 0.9992,
+   "change_24h_pct": 0.02,
+   "egp": 54.1,
+   "name_ar": "تيثر"
+  },
+  "binancecoin": {
+   "usd": 454.87,
+   "change_24h_pct": 4.37,
+   "egp": 24628.98,
+   "name_ar": "بينانس كوين"
+  },
+  "solana": {
+   "usd": 60.08,
+   "change_24h_pct": 4.14,
+   "egp": 3253.04,
+   "name_ar": "سولانا"
+  },
+  "ripple": {
+   "usd": 0.793,
+   "change_24h_pct": 2.99,
+   "egp": 42.94,
+   "name_ar": "ريبل"
+  }
+ },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
   "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "failed: HTTP 403 from https://data-api.binance.vision/api/v3/ticker/24hr?symbols=%5B%22BTCUSDT%22%2C%22ETHUSDT%22%2C%22BNBUSDT%22%2C%22SOLUSDT%22%2C%22XRPUSDT%22%2C%22USDCUSDT%22%5D"
+  "crypto": "ok (kraken+coinbase)"
  }
 }
