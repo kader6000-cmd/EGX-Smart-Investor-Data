@@ -1,0 +1,112 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-19T00:47:04.604000Z",
+ "date": "2026-12-19",
+ "usd_egp": 54.1451,
+ "fx": {
+  "USD": {
+   "egp": 54.1451,
+   "code": "USD",
+   "name_ar": "الدولار الأمريكي"
+  },
+  "EUR": {
+   "egp": 57.9569,
+   "code": "EUR",
+   "name_ar": "اليورو"
+  },
+  "GBP": {
+   "egp": 69.2871,
+   "code": "GBP",
+   "name_ar": "الجنيه الإسترليني"
+  },
+  "CHF": {
+   "egp": 62.3662,
+   "code": "CHF",
+   "name_ar": "الفرنك السويسري"
+  },
+  "JPY": {
+   "egp": 0.3353,
+   "code": "JPY",
+   "name_ar": "الين الياباني"
+  },
+  "CNY": {
+   "egp": 8.0768,
+   "code": "CNY",
+   "name_ar": "اليوان الصيني"
+  },
+  "SAR": {
+   "egp": 14.4387,
+   "code": "SAR",
+   "name_ar": "الريال السعودي"
+  },
+  "AED": {
+   "egp": 14.7434,
+   "code": "AED",
+   "name_ar": "الدرهم الإماراتي"
+  },
+  "KWD": {
+   "egp": 173.3098,
+   "code": "KWD",
+   "name_ar": "الدينار الكويتي"
+  },
+  "QAR": {
+   "egp": 14.875,
+   "code": "QAR",
+   "name_ar": "الريال القطري"
+  },
+  "BHD": {
+   "egp": 144.0029,
+   "code": "BHD",
+   "name_ar": "الدينار البحريني"
+  },
+  "OMR": {
+   "egp": 140.8206,
+   "code": "OMR",
+   "name_ar": "الريال العماني"
+  },
+  "JOD": {
+   "egp": 76.3683,
+   "code": "JOD",
+   "name_ar": "الدينار الأردني"
+  }
+ },
+ "metals": {
+  "gold": {
+   "name_ar": "الذهب",
+   "usd_per_oz": 3657.75,
+   "egp_per_gram": 6645.75,
+   "egp_per_oz": 206706.09,
+   "egp_per_gram_24_global": 6367.43,
+   "egp_per_gram_21_global": 5571.5,
+   "egp_per_gram_18_global": 4775.57,
+   "price_basis": "local",
+   "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
+   "price_updated_text": "18 ديسمبر 2026 - 11:58 م",
+   "egp_per_gram_24": 6645.75,
+   "egp_per_gram_21": 5815,
+   "egp_per_gram_18": 4984.25,
+   "egp_per_gram_24_buy": 6588.5,
+   "egp_per_gram_21_buy": 5765,
+   "egp_per_gram_18_buy": 4941.5
+  },
+  "silver": {
+   "name_ar": "الفضة",
+   "usd_per_oz": 42.91,
+   "egp_per_gram": 74.69,
+   "egp_per_oz": 2323.18
+  },
+  "platinum": {
+   "name_ar": "البلاتين",
+   "usd_per_oz": 1326.35,
+   "egp_per_gram": 2308.92,
+   "egp_per_oz": 71815.35
+  }
+ },
+ "crypto": null,
+ "sources": {
+  "fx": "ok (frankfurter+er-api)",
+  "metals": "ok",
+  "gold_local": "ok (iSagha)",
+  "crypto": "failed: HTTP 429 from https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,tether,binancecoin,solana,ripple&vs_currencies=usd,egp&include_24hr_change=true"
+ }
+}
