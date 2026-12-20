@@ -1,22 +1,22 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T08:02:29.605000Z",
+ "generated_at": "2026-12-20T08:17:29.580000Z",
  "mode": "intraday",
  "source": "MUBASHER",
- "coverage": 150,
+ "coverage": 181,
  "universe": 223,
  "partial": true,
- "coverage_label_ar": "بيانات جزئية: 150 من 223 سهم",
+ "coverage_label_ar": "بيانات جزئية: 181 من 223 سهم",
  "published": true,
- "stale": true,
+ "stale": false,
  "freshness": {
-  "identical_fraction": 1,
-  "compared": 150
+  "identical_fraction": 0,
+  "compared": 119
  },
  "errors": [
-  "egx_bff: BFF market-watch failed: Pagination incomplete: received 0 rows, API totalCount=1",
+  "EGX_BFF: coverage",
   "eodhd: STUB: EODHD needs EODHD_API_KEY (paid fallback)"
  ],
- "session_date": "2026-12-17",
+ "session_date": "2026-12-20",
  "market_status": "OPEN"
 }
