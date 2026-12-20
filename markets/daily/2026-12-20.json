@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T02:47:04.666000Z",
+ "generated_at": "2026-12-20T03:47:04.717000Z",
  "date": "2026-12-20",
  "usd_egp": 54.146,
  "fx": {
@@ -122,9 +122,9 @@
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 449.2,
-   "change_24h_pct": -0.27,
-   "egp": 24322.38,
+   "usd": 449.36,
+   "change_24h_pct": -0.29,
+   "egp": 24331.05,
    "name_ar": "بينانس كوين"
   },
   "solana": {
@@ -144,6 +144,6 @@
   "fx": "ok (frankfurter+er-api)",
   "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "ok (kraken+okx)"
  }
 }
