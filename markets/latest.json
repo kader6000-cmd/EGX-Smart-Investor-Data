@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T21:47:04.816000Z",
+ "generated_at": "2026-12-20T22:47:04.700000Z",
  "date": "2026-12-20",
  "usd_egp": 54.146,
  "fx": {
@@ -122,9 +122,9 @@
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 450.5,
-   "change_24h_pct": -0.82,
-   "egp": 24392.77,
+   "usd": 447.69,
+   "change_24h_pct": -1.37,
+   "egp": 24240.62,
    "name_ar": "بينانس كوين"
   },
   "solana": {
