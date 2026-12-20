@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T06:47:04.748000Z",
+ "generated_at": "2026-12-20T07:47:04.710000Z",
  "date": "2026-12-20",
  "usd_egp": 54.146,
  "fx": {
@@ -73,12 +73,12 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": null,
+   "usd_per_oz": 3657.75,
    "egp_per_gram": 6628.5,
    "egp_per_oz": 206169.55,
-   "egp_per_gram_24_global": null,
-   "egp_per_gram_21_global": null,
-   "egp_per_gram_18_global": null,
+   "egp_per_gram_24_global": 6367.53,
+   "egp_per_gram_21_global": 5571.59,
+   "egp_per_gram_18_global": 4775.65,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": "19 ديسمبر 2026 - 2:36 م",
@@ -104,46 +104,46 @@
  },
  "crypto": {
   "bitcoin": {
-   "usd": 46956.8,
-   "change_24h_pct": 2.75,
-   "egp": 2542522.89,
+   "usd": 46506.4,
+   "change_24h_pct": -1.14,
+   "egp": 2518135.53,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1545.66,
-   "change_24h_pct": 2.05,
-   "egp": 83691.31,
+   "usd": 1548.08,
+   "change_24h_pct": -0.95,
+   "egp": 83822.34,
    "name_ar": "إيثيريوم"
   },
   "tether": {
    "usd": 0.9992,
-   "change_24h_pct": 0.01,
+   "change_24h_pct": 0,
    "egp": 54.1,
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 451.63,
-   "change_24h_pct": -0.48,
-   "egp": 24453.96,
+   "usd": 451.5,
+   "change_24h_pct": -1,
+   "egp": 24446.92,
    "name_ar": "بينانس كوين"
   },
   "solana": {
-   "usd": 59.78,
-   "change_24h_pct": 3.62,
-   "egp": 3236.85,
+   "usd": 59.67,
+   "change_24h_pct": -0.98,
+   "egp": 3230.89,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.7892,
-   "change_24h_pct": 2.49,
-   "egp": 42.73,
+   "usd": 0.7826,
+   "change_24h_pct": -1.31,
+   "egp": 42.37,
    "name_ar": "ريبل"
   }
  },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing gold_global, silver, platinum; kept previous metals.silver from 2026-12-20T05:47:04.621000Z; kept previous metals.platinum from 2026-12-20T05:47:04.621000Z",
+  "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "ok (kraken+okx)"
  }
 }
