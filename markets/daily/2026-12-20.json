@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T20:47:04.968000Z",
+ "generated_at": "2026-12-20T21:47:04.816000Z",
  "date": "2026-12-20",
  "usd_egp": 54.146,
  "fx": {
@@ -73,12 +73,12 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": null,
+   "usd_per_oz": 3657.75,
    "egp_per_gram": 6628.5,
    "egp_per_oz": 206169.55,
-   "egp_per_gram_24_global": null,
-   "egp_per_gram_21_global": null,
-   "egp_per_gram_18_global": null,
+   "egp_per_gram_24_global": 6367.53,
+   "egp_per_gram_21_global": 5571.59,
+   "egp_per_gram_18_global": 4775.65,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": "20 ديسمبر 2026 - 1:05 م",
@@ -122,9 +122,9 @@
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 453.39,
-   "change_24h_pct": 0.04,
-   "egp": 24549.25,
+   "usd": 450.5,
+   "change_24h_pct": -0.82,
+   "egp": 24392.77,
    "name_ar": "بينانس كوين"
   },
   "solana": {
@@ -142,8 +142,8 @@
  },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing gold_global",
+  "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+okx)"
+  "crypto": "ok (kraken+coinbase)"
  }
 }
