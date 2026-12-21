@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T07:47:29.603000Z",
+ "generated_at": "2026-12-21T08:02:29.628000Z",
  "mode": "intraday",
  "source": "MUBASHER",
  "coverage": 219,
@@ -18,5 +18,5 @@
   "eodhd: STUB: EODHD needs EODHD_API_KEY (paid fallback)"
  ],
  "session_date": "2026-12-20",
- "market_status": "PRE_OPEN"
+ "market_status": "OPEN"
 }
