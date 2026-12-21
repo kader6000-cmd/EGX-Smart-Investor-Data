@@ -1,71 +1,71 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T23:47:04.859000Z",
- "date": "2026-12-20",
- "usd_egp": 54.146,
+ "generated_at": "2026-12-21T00:47:04.737000Z",
+ "date": "2026-12-21",
+ "usd_egp": 54.0907,
  "fx": {
   "USD": {
-   "egp": 54.146,
+   "egp": 54.0907,
    "code": "USD",
    "name_ar": "الدولار الأمريكي"
   },
   "EUR": {
-   "egp": 57.9579,
+   "egp": 57.8987,
    "code": "EUR",
    "name_ar": "اليورو"
   },
   "GBP": {
-   "egp": 69.2883,
+   "egp": 69.2175,
    "code": "GBP",
    "name_ar": "الجنيه الإسترليني"
   },
   "CHF": {
-   "egp": 62.3673,
+   "egp": 62.3036,
    "code": "CHF",
    "name_ar": "الفرنك السويسري"
   },
   "JPY": {
-   "egp": 0.3353,
+   "egp": 0.3349,
    "code": "JPY",
    "name_ar": "الين الياباني"
   },
   "CNY": {
-   "egp": 8.0769,
+   "egp": 8.0687,
    "code": "CNY",
    "name_ar": "اليوان الصيني"
   },
   "SAR": {
-   "egp": 14.4389,
+   "egp": 14.4242,
    "code": "SAR",
    "name_ar": "الريال السعودي"
   },
   "AED": {
-   "egp": 14.7436,
+   "egp": 14.7286,
    "code": "AED",
    "name_ar": "الدرهم الإماراتي"
   },
   "KWD": {
-   "egp": 173.3865,
+   "egp": 173.3654,
    "code": "KWD",
    "name_ar": "الدينار الكويتي"
   },
   "QAR": {
-   "egp": 14.8753,
+   "egp": 14.8601,
    "code": "QAR",
    "name_ar": "الريال القطري"
   },
   "BHD": {
-   "egp": 144.0053,
+   "egp": 143.8582,
    "code": "BHD",
    "name_ar": "الدينار البحريني"
   },
   "OMR": {
-   "egp": 140.8229,
+   "egp": 140.6791,
    "code": "OMR",
    "name_ar": "الريال العماني"
   },
   "JOD": {
-   "egp": 76.3695,
+   "egp": 76.2915,
    "code": "JOD",
    "name_ar": "الدينار الأردني"
   }
@@ -73,12 +73,12 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3669.86,
+   "usd_per_oz": 3686.43,
    "egp_per_gram": 6628.5,
    "egp_per_oz": 206169.55,
-   "egp_per_gram_24_global": 6388.61,
-   "egp_per_gram_21_global": 5590.03,
-   "egp_per_gram_18_global": 4791.46,
+   "egp_per_gram_24_global": 6410.9,
+   "egp_per_gram_21_global": 5609.54,
+   "egp_per_gram_18_global": 4808.18,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": null,
@@ -91,52 +91,46 @@
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 43.3,
-   "egp_per_gram": 75.38,
-   "egp_per_oz": 2344.49
+   "usd_per_oz": 43.45,
+   "egp_per_gram": 75.56,
+   "egp_per_oz": 2350.3
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1339.79,
-   "egp_per_gram": 2332.35,
-   "egp_per_oz": 72544.27
+   "usd_per_oz": 1347.1,
+   "egp_per_gram": 2342.68,
+   "egp_per_oz": 72865.58
   }
  },
  "crypto": {
   "bitcoin": {
    "usd": 46831.5,
    "change_24h_pct": -0.44,
-   "egp": 2535738.4,
+   "egp": 2533148.62,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
    "usd": 1551.98,
    "change_24h_pct": -0.7,
-   "egp": 84033.51,
+   "egp": 83947.68,
    "name_ar": "إيثيريوم"
   },
   "tether": {
    "usd": 0.9992,
    "change_24h_pct": 0,
-   "egp": 54.1,
+   "egp": 54.05,
    "name_ar": "تيثر"
-  },
-  "binancecoin": {
-   "usd": 450.52,
-   "change_24h_pct": -0.79,
-   "egp": 24393.86,
-   "name_ar": "بينانس كوين"
   },
   "solana": {
    "usd": 60.32,
    "change_24h_pct": 0.1,
-   "egp": 3266.09,
+   "egp": 3262.75,
    "name_ar": "سولانا"
   },
   "ripple": {
    "usd": 0.7878,
    "change_24h_pct": -0.65,
-   "egp": 42.66,
+   "egp": 42.61,
    "name_ar": "ريبل"
   }
  },
@@ -144,6 +138,6 @@
   "fx": "ok (frankfurter+er-api)",
   "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "partial (kraken): missing binancecoin"
  }
 }
