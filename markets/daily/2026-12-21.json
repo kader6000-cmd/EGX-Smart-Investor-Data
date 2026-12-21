@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T14:47:04.756000Z",
+ "generated_at": "2026-12-21T15:47:05.054000Z",
  "date": "2026-12-21",
  "usd_egp": 54.0907,
  "fx": {
@@ -73,33 +73,33 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3629.63,
-   "egp_per_gram": 6565.75,
-   "egp_per_oz": 204217.81,
-   "egp_per_gram_24_global": 6312.13,
-   "egp_per_gram_21_global": 5523.11,
-   "egp_per_gram_18_global": 4734.1,
+   "usd_per_oz": 3623.3,
+   "egp_per_gram": 6554.25,
+   "egp_per_oz": 203860.11,
+   "egp_per_gram_24_global": 6301.12,
+   "egp_per_gram_21_global": 5513.48,
+   "egp_per_gram_18_global": 4725.84,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
-   "price_updated_text": "21 ديسمبر 2026 - 4:46 م",
-   "egp_per_gram_24": 6565.75,
-   "egp_per_gram_21": 5745,
-   "egp_per_gram_18": 4924.25,
-   "egp_per_gram_24_buy": 6508.5,
-   "egp_per_gram_21_buy": 5695,
-   "egp_per_gram_18_buy": 4881.5
+   "price_updated_text": "21 ديسمبر 2026 - 5:46 م",
+   "egp_per_gram_24": 6554.25,
+   "egp_per_gram_21": 5735,
+   "egp_per_gram_18": 4915.75,
+   "egp_per_gram_24_buy": 6497.25,
+   "egp_per_gram_21_buy": 5685,
+   "egp_per_gram_18_buy": 4872.75
+  },
+  "platinum": {
+   "name_ar": "البلاتين",
+   "usd_per_oz": 1321.51,
+   "egp_per_gram": 2298.18,
+   "egp_per_oz": 71481.4
   },
   "silver": {
    "name_ar": "الفضة",
    "usd_per_oz": 42.13,
    "egp_per_gram": 73.27,
    "egp_per_oz": 2279
-  },
-  "platinum": {
-   "name_ar": "البلاتين",
-   "usd_per_oz": 1323.2,
-   "egp_per_gram": 2301.12,
-   "egp_per_oz": 71572.81
   }
  },
  "crypto": {
@@ -122,9 +122,9 @@
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 436.95,
-   "change_24h_pct": -2.41,
-   "egp": 23634.93,
+   "usd": 439.3,
+   "change_24h_pct": -2.25,
+   "egp": 23762.04,
    "name_ar": "بينانس كوين"
   },
   "solana": {
@@ -142,7 +142,7 @@
  },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "ok",
+  "metals": "partial: missing silver; kept previous metals.silver from 2026-12-21T14:47:04.756000Z",
   "gold_local": "ok (iSagha)",
   "crypto": "ok (kraken+coinbase)"
  }
