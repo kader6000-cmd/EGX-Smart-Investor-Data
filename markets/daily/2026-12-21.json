@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T01:47:04.684000Z",
+ "generated_at": "2026-12-21T02:47:04.680000Z",
  "date": "2026-12-21",
  "usd_egp": 54.0907,
  "fx": {
@@ -73,12 +73,12 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3671.74,
+   "usd_per_oz": 3647.11,
    "egp_per_gram": 6628.5,
    "egp_per_oz": 206169.55,
-   "egp_per_gram_24_global": 6385.36,
-   "egp_per_gram_21_global": 5587.19,
-   "egp_per_gram_18_global": 4789.02,
+   "egp_per_gram_24_global": 6342.53,
+   "egp_per_gram_21_global": 5549.71,
+   "egp_per_gram_18_global": 4756.9,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": null,
@@ -121,6 +121,12 @@
    "egp": 54.05,
    "name_ar": "تيثر"
   },
+  "binancecoin": {
+   "usd": 445.74,
+   "change_24h_pct": -0.78,
+   "egp": 24110.39,
+   "name_ar": "بينانس كوين"
+  },
   "solana": {
    "usd": 60.32,
    "change_24h_pct": 0.1,
@@ -136,8 +142,8 @@
  },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing platinum; kept previous metals.platinum from 2026-12-21T00:47:04.737000Z",
+  "metals": "partial: missing silver, platinum; kept previous metals.silver from 2026-12-21T01:47:04.684000Z; kept previous metals.platinum from 2026-12-21T01:47:04.684000Z",
   "gold_local": "ok (iSagha)",
-  "crypto": "partial (kraken): missing binancecoin"
+  "crypto": "ok (kraken+coinbase)"
  }
 }
