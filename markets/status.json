@@ -1,16 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T23:47:04.859000Z",
- "date": "2026-12-20",
+ "generated_at": "2026-12-21T00:47:04.737000Z",
+ "date": "2026-12-21",
  "published": true,
  "usd_egp_source": "er-api",
  "sources": {
   "fx": "ok (frankfurter+er-api)",
   "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "partial (kraken): missing binancecoin"
  },
  "errors": {
-  "okx": "HTTP 429 from https://www.okx.com/api/v5/market/ticker?instId=BNB-USDT"
+  "okx": "HTTP 429 from https://www.okx.com/api/v5/market/ticker?instId=BNB-USDT",
+  "coinbase": "HTTP 429 from https://api.exchange.coinbase.com/products/BNB-USD/stats"
  }
 }
