@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T13:47:04.682000Z",
+ "generated_at": "2026-12-22T14:47:04.764000Z",
  "date": "2026-12-22",
  "usd_egp": 53.9319,
  "fx": {
@@ -73,33 +73,33 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3580.57,
-   "egp_per_gram": 6445.75,
-   "egp_per_oz": 200485.39,
-   "egp_per_gram_24_global": 6208.53,
-   "egp_per_gram_21_global": 5432.46,
-   "egp_per_gram_18_global": 4656.4,
+   "usd_per_oz": 3594.97,
+   "egp_per_gram": 6468.5,
+   "egp_per_oz": 201192.99,
+   "egp_per_gram_24_global": 6233.5,
+   "egp_per_gram_21_global": 5454.31,
+   "egp_per_gram_18_global": 4675.12,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
-   "price_updated_text": "22 ديسمبر 2026 - 3:45 م",
-   "egp_per_gram_24": 6445.75,
-   "egp_per_gram_21": 5640,
-   "egp_per_gram_18": 4834.25,
-   "egp_per_gram_24_buy": 6388.5,
-   "egp_per_gram_21_buy": 5590,
-   "egp_per_gram_18_buy": 4791.5
+   "price_updated_text": "22 ديسمبر 2026 - 4:47 م",
+   "egp_per_gram_24": 6468.5,
+   "egp_per_gram_21": 5660,
+   "egp_per_gram_18": 4851.5,
+   "egp_per_gram_24_buy": 6411.5,
+   "egp_per_gram_21_buy": 5610,
+   "egp_per_gram_18_buy": 4808.5
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 40.9,
-   "egp_per_gram": 70.91,
-   "egp_per_oz": 2205.63
+   "usd_per_oz": 41.47,
+   "egp_per_gram": 71.91,
+   "egp_per_oz": 2236.66
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1308.56,
-   "egp_per_gram": 2268.98,
-   "egp_per_oz": 70573.13
+   "usd_per_oz": 1320,
+   "egp_per_gram": 2288.81,
+   "egp_per_oz": 71190.11
   }
  },
  "crypto": {
@@ -122,9 +122,9 @@
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 441.61,
-   "change_24h_pct": 0.79,
-   "egp": 23816.87,
+   "usd": 443.1,
+   "change_24h_pct": 1,
+   "egp": 23897.22,
    "name_ar": "بينانس كوين"
   },
   "solana": {
@@ -144,6 +144,6 @@
   "fx": "ok (frankfurter+er-api)",
   "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+okx)"
+  "crypto": "ok (kraken+coinbase)"
  }
 }
