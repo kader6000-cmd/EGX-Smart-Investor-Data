@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T11:47:04.734000Z",
+ "generated_at": "2026-12-22T12:47:04.864000Z",
  "date": "2026-12-22",
  "usd_egp": 53.9319,
  "fx": {
@@ -73,33 +73,33 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3586.3,
-   "egp_per_gram": 6485.75,
-   "egp_per_oz": 201729.53,
-   "egp_per_gram_24_global": 6218.46,
-   "egp_per_gram_21_global": 5441.15,
-   "egp_per_gram_18_global": 4663.84,
+   "usd_per_oz": 3584.37,
+   "egp_per_gram": 6474.25,
+   "egp_per_oz": 201371.83,
+   "egp_per_gram_24_global": 6215.12,
+   "egp_per_gram_21_global": 5438.23,
+   "egp_per_gram_18_global": 4661.34,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
-   "price_updated_text": "22 ديسمبر 2026 - 1:46 م",
-   "egp_per_gram_24": 6485.75,
-   "egp_per_gram_21": 5675,
-   "egp_per_gram_18": 4864.25,
-   "egp_per_gram_24_buy": 6428.5,
-   "egp_per_gram_21_buy": 5625,
-   "egp_per_gram_18_buy": 4821.5
-  },
-  "platinum": {
-   "name_ar": "البلاتين",
-   "usd_per_oz": 1310.13,
-   "egp_per_gram": 2271.7,
-   "egp_per_oz": 70657.8
+   "price_updated_text": "22 ديسمبر 2026 - 2:46 م",
+   "egp_per_gram_24": 6474.25,
+   "egp_per_gram_21": 5665,
+   "egp_per_gram_18": 4855.75,
+   "egp_per_gram_24_buy": 6417.25,
+   "egp_per_gram_21_buy": 5615,
+   "egp_per_gram_18_buy": 4812.75
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 41.18,
-   "egp_per_gram": 71.41,
-   "egp_per_oz": 2221
+   "usd_per_oz": 40.98,
+   "egp_per_gram": 71.06,
+   "egp_per_oz": 2210.1
+  },
+  "platinum": {
+   "name_ar": "البلاتين",
+   "usd_per_oz": 1305.26,
+   "egp_per_gram": 2263.26,
+   "egp_per_oz": 70395.15
   }
  },
  "crypto": {
@@ -121,12 +121,6 @@
    "egp": 53.87,
    "name_ar": "تيثر"
   },
-  "binancecoin": {
-   "usd": 443.69,
-   "change_24h_pct": 0.52,
-   "egp": 23929.04,
-   "name_ar": "بينانس كوين"
-  },
   "solana": {
    "usd": 56.9,
    "change_24h_pct": -1.85,
@@ -142,8 +136,8 @@
  },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing silver; kept previous metals.silver from 2026-12-22T10:47:04.766000Z",
+  "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "partial (kraken): missing binancecoin"
  }
 }
