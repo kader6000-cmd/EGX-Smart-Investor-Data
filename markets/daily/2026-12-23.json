@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T15:47:04.652000Z",
+ "generated_at": "2026-12-23T16:47:04.726000Z",
  "date": "2026-12-23",
  "usd_egp": 53.8267,
  "fx": {
@@ -73,33 +73,33 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3580.75,
-   "egp_per_gram": 6411.5,
-   "egp_per_oz": 199420.09,
-   "egp_per_gram_24_global": 6196.73,
-   "egp_per_gram_21_global": 5422.14,
-   "egp_per_gram_18_global": 4647.55,
+   "usd_per_oz": 3587.85,
+   "egp_per_gram": 6417.25,
+   "egp_per_oz": 199598.94,
+   "egp_per_gram_24_global": 6209.02,
+   "egp_per_gram_21_global": 5432.89,
+   "egp_per_gram_18_global": 4656.77,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
-   "price_updated_text": "23 ديسمبر 2026 - 5:46 م",
-   "egp_per_gram_24": 6411.5,
-   "egp_per_gram_21": 5610,
-   "egp_per_gram_18": 4808.5,
-   "egp_per_gram_24_buy": 6354.25,
-   "egp_per_gram_21_buy": 5560,
-   "egp_per_gram_18_buy": 4765.75
+   "price_updated_text": "23 ديسمبر 2026 - 6:46 م",
+   "egp_per_gram_24": 6417.25,
+   "egp_per_gram_21": 5615,
+   "egp_per_gram_18": 4812.75,
+   "egp_per_gram_24_buy": 6360,
+   "egp_per_gram_21_buy": 5565,
+   "egp_per_gram_18_buy": 4770
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 40.96,
-   "egp_per_gram": 70.89,
-   "egp_per_oz": 2204.96
+   "usd_per_oz": 41.33,
+   "egp_per_gram": 71.52,
+   "egp_per_oz": 2224.52
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1330.5,
-   "egp_per_gram": 2302.52,
-   "egp_per_oz": 71616.42
+   "usd_per_oz": 1344.35,
+   "egp_per_gram": 2326.49,
+   "egp_per_oz": 72361.92
   }
  },
  "crypto": {
@@ -121,12 +121,6 @@
    "egp": 53.77,
    "name_ar": "تيثر"
   },
-  "binancecoin": {
-   "usd": 446.84,
-   "change_24h_pct": 0.78,
-   "egp": 24051.92,
-   "name_ar": "بينانس كوين"
-  },
   "solana": {
    "usd": 57.52,
    "change_24h_pct": -0.78,
@@ -144,6 +138,6 @@
   "fx": "ok (frankfurter+er-api)",
   "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "partial (kraken): missing binancecoin"
  }
 }
