@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T06:47:04.725000Z",
+ "generated_at": "2026-12-23T07:47:04.734000Z",
  "date": "2026-12-23",
  "usd_egp": 53.8267,
  "fx": {
@@ -73,12 +73,12 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3594.44,
+   "usd_per_oz": 3605.7,
    "egp_per_gram": 6440,
    "egp_per_oz": 200306.54,
-   "egp_per_gram_24_global": 6220.42,
-   "egp_per_gram_21_global": 5442.87,
-   "egp_per_gram_18_global": 4665.31,
+   "egp_per_gram_24_global": 6239.91,
+   "egp_per_gram_21_global": 5459.92,
+   "egp_per_gram_18_global": 4679.93,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": null,
@@ -91,15 +91,15 @@
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 40.94,
-   "egp_per_gram": 70.86,
-   "egp_per_oz": 2203.91
+   "usd_per_oz": 41.44,
+   "egp_per_gram": 71.71,
+   "egp_per_oz": 2230.31
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1309.85,
-   "egp_per_gram": 2266.78,
-   "egp_per_oz": 70504.9
+   "usd_per_oz": 1315.85,
+   "egp_per_gram": 2277.17,
+   "egp_per_oz": 70827.86
   }
  },
  "crypto": {
@@ -122,9 +122,9 @@
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 450.05,
-   "change_24h_pct": 3,
-   "egp": 24224.71,
+   "usd": 450.34,
+   "change_24h_pct": 2.58,
+   "egp": 24240.32,
    "name_ar": "بينانس كوين"
   },
   "solana": {
@@ -144,6 +144,6 @@
   "fx": "ok (frankfurter+er-api)",
   "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+okx)"
+  "crypto": "ok (kraken+coinbase)"
  }
 }
