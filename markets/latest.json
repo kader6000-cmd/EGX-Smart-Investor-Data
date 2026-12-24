@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T21:47:04.728000Z",
+ "generated_at": "2026-12-24T22:47:04.714000Z",
  "date": "2026-12-24",
  "usd_egp": 53.8974,
  "fx": {
@@ -73,12 +73,12 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": null,
+   "usd_per_oz": 3636.99,
    "egp_per_gram": 6428.5,
    "egp_per_oz": 199948.85,
-   "egp_per_gram_24_global": null,
-   "egp_per_gram_21_global": null,
-   "egp_per_gram_18_global": null,
+   "egp_per_gram_24_global": 6302.32,
+   "egp_per_gram_21_global": 5514.53,
+   "egp_per_gram_18_global": 4726.74,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": "24 ديسمبر 2026 - 8:44 م",
@@ -104,46 +104,46 @@
  },
  "crypto": {
   "bitcoin": {
-   "usd": 48485.9,
-   "change_24h_pct": 3.15,
-   "egp": 2613263.95,
+   "usd": 48874,
+   "change_24h_pct": 3.98,
+   "egp": 2634181.53,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1546.51,
-   "change_24h_pct": 1.44,
-   "egp": 83352.87,
+   "usd": 1553.29,
+   "change_24h_pct": 1.89,
+   "egp": 83718.29,
    "name_ar": "إيثيريوم"
   },
   "tether": {
-   "usd": 0.9993,
-   "change_24h_pct": 0.05,
-   "egp": 53.86,
+   "usd": 0.9994,
+   "change_24h_pct": 0.06,
+   "egp": 53.87,
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 459.31,
-   "change_24h_pct": 1.35,
-   "egp": 24755.61,
+   "usd": 461.59,
+   "change_24h_pct": 1.86,
+   "egp": 24878.5,
    "name_ar": "بينانس كوين"
   },
   "solana": {
-   "usd": 60.27,
-   "change_24h_pct": 1.88,
-   "egp": 3248.4,
+   "usd": 60.83,
+   "change_24h_pct": 2.82,
+   "egp": 3278.58,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.7972,
-   "change_24h_pct": 2.97,
-   "egp": 42.97,
+   "usd": 0.8085,
+   "change_24h_pct": 4.42,
+   "egp": 43.58,
    "name_ar": "ريبل"
   }
  },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing gold_global",
+  "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+okx)"
+  "crypto": "ok (kraken+coinbase)"
  }
 }
