@@ -1,20 +1,20 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T08:17:29.601000Z",
+ "generated_at": "2026-12-24T08:32:29.620000Z",
  "mode": "intraday",
  "source": "MUBASHER",
- "coverage": 166,
+ "coverage": 194,
  "universe": 223,
  "partial": true,
- "coverage_label_ar": "بيانات جزئية: 166 من 223 سهم",
+ "coverage_label_ar": "بيانات جزئية: 194 من 223 سهم",
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0,
-  "compared": 164
+  "identical_fraction": 0.0311,
+  "compared": 193
  },
  "errors": [
-  "EGX_BFF: coverage",
+  "EGX_BFF: publish",
   "eodhd: STUB: EODHD needs EODHD_API_KEY (paid fallback)"
  ],
  "session_date": "2026-12-24",
