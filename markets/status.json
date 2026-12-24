@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T21:47:04.728000Z",
+ "generated_at": "2026-12-24T22:47:04.714000Z",
  "date": "2026-12-24",
  "published": true,
  "usd_egp_source": "er-api",
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing gold_global",
+  "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+okx)"
+  "crypto": "ok (kraken+coinbase)"
  },
  "errors": {
-  "metals": "HTTP 522 from https://api.gold-api.com/price/XAU"
+  "okx": "HTTP 429 from https://www.okx.com/api/v5/market/ticker?instId=BNB-USDT"
  }
 }
