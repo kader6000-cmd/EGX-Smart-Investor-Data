@@ -1,22 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T08:32:29.620000Z",
+ "generated_at": "2026-12-24T08:47:29.648000Z",
  "mode": "intraday",
  "source": "MUBASHER",
- "coverage": 194,
+ "coverage": 203,
  "universe": 223,
- "partial": true,
- "coverage_label_ar": "بيانات جزئية: 194 من 223 سهم",
+ "partial": false,
+ "coverage_label_ar": null,
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.0311,
-  "compared": 193
+  "identical_fraction": 0.0297,
+  "compared": 202
  },
- "errors": [
-  "EGX_BFF: publish",
-  "eodhd: STUB: EODHD needs EODHD_API_KEY (paid fallback)"
- ],
+ "errors": [],
  "session_date": "2026-12-24",
  "market_status": "OPEN"
 }
