@@ -1,22 +1,22 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T14:02:20.187000Z",
+ "generated_at": "2026-12-24T14:02:20.087000Z",
  "mode": "evening",
  "data_kind": "same-day-intraday",
  "official": false,
  "source": "MUBASHER",
- "coverage": 225,
+ "coverage": 229,
  "universe": 241,
  "partial": false,
  "coverage_label_ar": null,
  "published": true,
  "refused_reason": null,
  "freshness": {
-  "identical_fraction": 0.0489,
-  "compared": 184
+  "identical_fraction": 0.0795,
+  "compared": 176
  },
  "errors": [],
- "session_date": "2026-12-23",
- "prev_official_session_date": "2026-12-22",
+ "session_date": "2026-12-24",
+ "prev_official_session_date": "2026-12-23",
  "market_status": "CLOSED"
 }
