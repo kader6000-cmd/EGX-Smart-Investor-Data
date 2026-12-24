@@ -1,14 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T20:47:04.752000Z",
+ "generated_at": "2026-12-24T21:47:04.728000Z",
  "date": "2026-12-24",
  "published": true,
  "usd_egp_source": "er-api",
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "ok",
+  "metals": "partial: missing gold_global",
   "gold_local": "ok (iSagha)",
   "crypto": "ok (kraken+okx)"
  },
- "errors": {}
+ "errors": {
+  "metals": "HTTP 522 from https://api.gold-api.com/price/XAU"
+ }
 }
