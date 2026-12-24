@@ -1,19 +1,22 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T13:47:20.231000Z",
+ "generated_at": "2026-12-24T14:47:20.058000Z",
  "mode": "close",
- "source": "EGX_BFF",
+ "source": "MUBASHER",
  "coverage": 213,
  "universe": 223,
  "partial": false,
  "coverage_label_ar": null,
  "published": true,
- "stale": false,
+ "stale": true,
  "freshness": {
-  "identical_fraction": 0.719,
+  "identical_fraction": 1,
   "compared": 210
  },
- "errors": [],
+ "errors": [
+  "egx_bff: BFF market-watch failed: request failed (https://beta.egx.com.eg/api/bff/egx/market-watch?Page=1&PageSize=500&SortBy=Volume&SortDescending=true): The operation was aborted due to timeout",
+  "eodhd: STUB: EODHD needs EODHD_API_KEY (paid fallback)"
+ ],
  "session_date": "2026-12-24",
  "market_status": "CLOSED"
 }
