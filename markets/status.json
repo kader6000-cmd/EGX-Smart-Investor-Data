@@ -1,16 +1,18 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T07:47:04.711000Z",
+ "generated_at": "2026-12-24T08:47:04.726000Z",
  "date": "2026-12-24",
  "published": true,
  "usd_egp_source": "er-api",
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "ok",
+  "metals": "partial: missing silver; kept previous metals.silver from 2026-12-24T07:47:04.711000Z",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "partial (kraken): missing binancecoin"
  },
  "errors": {
-  "okx": "HTTP 429 from https://www.okx.com/api/v5/market/ticker?instId=BNB-USDT"
+  "metals": "HTTP 521 from https://api.gold-api.com/price/XAG",
+  "okx": "HTTP 429 from https://www.okx.com/api/v5/market/ticker?instId=BNB-USDT",
+  "coinbase": "HTTP 429 from https://api.exchange.coinbase.com/products/BNB-USD/stats"
  }
 }
