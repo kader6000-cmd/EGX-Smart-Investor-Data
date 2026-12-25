@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T11:47:04.746000Z",
+ "generated_at": "2026-12-25T12:47:04.690000Z",
  "date": "2026-12-25",
  "usd_egp": 53.8845,
  "fx": {
@@ -73,21 +73,21 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": null,
-   "egp_per_gram": 6428.5,
-   "egp_per_oz": 199948.85,
-   "egp_per_gram_24_global": null,
-   "egp_per_gram_21_global": null,
-   "egp_per_gram_18_global": null,
+   "usd_per_oz": 3636.99,
+   "egp_per_gram": 6417.25,
+   "egp_per_oz": 199598.94,
+   "egp_per_gram_24_global": 6300.81,
+   "egp_per_gram_21_global": 5513.21,
+   "egp_per_gram_18_global": 4725.61,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
-   "price_updated_text": "24 ديسمبر 2026 - 8:44 م",
-   "egp_per_gram_24": 6428.5,
-   "egp_per_gram_21": 5625,
-   "egp_per_gram_18": 4821.5,
-   "egp_per_gram_24_buy": 6371.5,
-   "egp_per_gram_21_buy": 5575,
-   "egp_per_gram_18_buy": 4778.5
+   "price_updated_text": "25 ديسمبر 2026 - 2:24 م",
+   "egp_per_gram_24": 6417.25,
+   "egp_per_gram_21": 5615,
+   "egp_per_gram_18": 4812.75,
+   "egp_per_gram_24_buy": 6360,
+   "egp_per_gram_21_buy": 5565,
+   "egp_per_gram_18_buy": 4770
   },
   "silver": {
    "name_ar": "الفضة",
@@ -104,15 +104,15 @@
  },
  "crypto": {
   "bitcoin": {
-   "usd": 50291.9,
-   "change_24h_pct": 2.25,
-   "egp": 2709953.89,
+   "usd": 50231.6,
+   "change_24h_pct": 2.13,
+   "egp": 2706704.65,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1606.51,
-   "change_24h_pct": 2.95,
-   "egp": 86565.99,
+   "usd": 1607.86,
+   "change_24h_pct": 3.04,
+   "egp": 86638.73,
    "name_ar": "إيثيريوم"
   },
   "tether": {
@@ -122,28 +122,28 @@
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 471.3,
-   "change_24h_pct": 1.96,
-   "egp": 25395.76,
+   "usd": 471.97,
+   "change_24h_pct": 1.87,
+   "egp": 25431.87,
    "name_ar": "بينانس كوين"
   },
   "solana": {
-   "usd": 62.34,
-   "change_24h_pct": 1.88,
-   "egp": 3359.16,
+   "usd": 62.24,
+   "change_24h_pct": 1.72,
+   "egp": 3353.77,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.8268,
-   "change_24h_pct": 2.01,
-   "egp": 44.55,
+   "usd": 0.8287,
+   "change_24h_pct": 2.26,
+   "egp": 44.65,
    "name_ar": "ريبل"
   }
  },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing gold_global",
+  "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "ok (kraken+okx)"
  }
 }
