@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T08:47:04.776000Z",
+ "generated_at": "2026-12-26T09:47:04.715000Z",
  "date": "2026-12-26",
  "usd_egp": 53.8774,
  "fx": {
@@ -74,20 +74,20 @@
   "gold": {
    "name_ar": "الذهب",
    "usd_per_oz": 3636.99,
-   "egp_per_gram": 6440,
-   "egp_per_oz": 200306.54,
+   "egp_per_gram": 6434.25,
+   "egp_per_oz": 200127.69,
    "egp_per_gram_24_global": 6299.98,
    "egp_per_gram_21_global": 5512.48,
    "egp_per_gram_18_global": 4724.98,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": null,
-   "egp_per_gram_24": 6440,
-   "egp_per_gram_21": 5635,
-   "egp_per_gram_18": 4830,
-   "egp_per_gram_24_buy": 6382.75,
-   "egp_per_gram_21_buy": 5585,
-   "egp_per_gram_18_buy": 4787.25
+   "egp_per_gram_24": 6434.25,
+   "egp_per_gram_21": 5630,
+   "egp_per_gram_18": 4825.75,
+   "egp_per_gram_24_buy": 6377.25,
+   "egp_per_gram_21_buy": 5580,
+   "egp_per_gram_18_buy": 4782.75
   },
   "silver": {
    "name_ar": "الفضة",
@@ -104,15 +104,15 @@
  },
  "crypto": {
   "bitcoin": {
-   "usd": 49106.1,
-   "change_24h_pct": -1.52,
-   "egp": 2645708.99,
+   "usd": 48938.5,
+   "change_24h_pct": -1.86,
+   "egp": 2636679.14,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1566.82,
-   "change_24h_pct": -1.33,
-   "egp": 84416.19,
+   "usd": 1563.6,
+   "change_24h_pct": -1.53,
+   "egp": 84242.7,
    "name_ar": "إيثيريوم"
   },
   "tether": {
@@ -122,9 +122,9 @@
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 464.59,
-   "change_24h_pct": -1.05,
-   "egp": 25030.9,
+   "usd": 463.36,
+   "change_24h_pct": -1.59,
+   "egp": 24964.63,
    "name_ar": "بينانس كوين"
   },
   "solana": {
@@ -134,9 +134,9 @@
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.8048,
-   "change_24h_pct": -1.67,
-   "egp": 43.36,
+   "usd": 0.8023,
+   "change_24h_pct": -1.97,
+   "egp": 43.23,
    "name_ar": "ريبل"
   }
  },
@@ -144,6 +144,6 @@
   "fx": "ok (frankfurter+er-api)",
   "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+okx)"
+  "crypto": "ok (kraken+coinbase)"
  }
 }
