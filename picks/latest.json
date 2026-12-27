@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T10:04:07.572135+00:00",
-  "cohort_date": "2026-12-17",
+  "generated_at": "2026-12-27T09:56:25.399264+00:00",
+  "cohort_date": "2026-12-24",
   "criteria_ar": "اتجاه صاعد آخر أسبوعين + نمو أرباح موجب + مضاعف ربحية 8 أو أقل + فحص الأصول والالتزامات",
   "disclaimer_ar": "مرشحين للمتابعة حسب قواعد الفرز، مش توصية شراء — القائمة بتتجدد أسبوعياً وكل مجموعة بتتراجع بالأرقام.",
   "picks": [
@@ -10,14 +10,30 @@
       "isin": "EGS38191C010",
       "name_ar": "ابوقير للاسمدة والصناعات الكيماوية",
       "sector_ar": "موارد أساسية",
-      "entry_price": 69.5,
-      "entry_date": "2026-12-17",
-      "pe_ratio": 5.07,
+      "entry_price": 71.3,
+      "entry_date": "2026-12-24",
+      "pe_ratio": 5.2,
       "yoy_growth_pct": 102.8,
-      "trend_return_pct": 0.7,
+      "trend_return_pct": 3.65,
       "trend_sessions": 11,
       "liabilities_to_assets": 0.19,
       "warnings": []
+    },
+    {
+      "ticker": "COMI",
+      "isin": "EGS60121C018",
+      "name_ar": "البنك التجاري الدولي -مصر (سى اى بى )",
+      "sector_ar": "بنوك",
+      "entry_price": 128.39,
+      "entry_date": "2026-12-24",
+      "pe_ratio": 5.21,
+      "yoy_growth_pct": 1.2,
+      "trend_return_pct": 2.3,
+      "trend_sessions": 11,
+      "liabilities_to_assets": 0.86,
+      "warnings": [
+        "high_liabilities_ratio"
+      ]
     }
   ]
 }
