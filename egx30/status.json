@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T10:47:29.514000Z",
+ "generated_at": "2026-12-27T11:02:29.524000Z",
  "mode": "intraday",
  "source": "MUBASHER",
  "coverage": 216,
@@ -10,8 +10,8 @@
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.0467,
-  "compared": 214
+  "identical_fraction": 0.0798,
+  "compared": 213
  },
  "errors": [],
  "session_date": "2026-12-27",
