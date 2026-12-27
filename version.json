@@ -1,9 +1,9 @@
 {
-  "data_version": 52,
-  "prices_through": "2026-12-23",
-  "rows": 184,
-  "sha256": "0fd00fb3763eaf69cefac7f4d37d5c1bf58b25a18db3978cc56e48fc38b3e352",
-  "published_at": "2026-12-24T08:17:24.967000+00:00",
+  "data_version": 53,
+  "prices_through": "2026-12-24",
+  "rows": 196,
+  "sha256": "7469ebd0959ed5238a7c65e25124e80231b72e1c9a9656d3772a109ade308bc8",
+  "published_at": "2026-12-27T08:17:24.900000+00:00",
   "source": "EGX BFF Market Watch",
-  "snapshot_id": 23
+  "snapshot_id": 24
 }
