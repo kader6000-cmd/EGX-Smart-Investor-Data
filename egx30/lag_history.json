@@ -1,1101 +1,6 @@
 [
  {
   "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 11312
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 10112
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209662
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 10097
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209460
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209733
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209464
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209469
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209733
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 11170
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 8865
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 11828
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 10995
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 210947
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 11211
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 11027
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 11207
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 211024
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 10095
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 225315
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209733
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209560
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 210818
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 11414
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209733
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 10087
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 10248
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 10166
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209733
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 211272
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209530
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 211632
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 11027
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209733
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209445
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209733
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 211809
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 10210
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209458
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 10988
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 10991
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 210481
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 11156
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 209536
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
-  "date": "2026-12-19",
-  "lag_sec": 0
- },
- {
-  "source": "MUBASHER",
   "date": "2026-12-20",
   "lag_sec": 8140
  },
@@ -128543,5 +127448,1100 @@
   "source": "MUBASHER",
   "date": "2026-12-24",
   "lag_sec": 10089
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8136
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8141
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10062
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10340
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 13021
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8141
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10197
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8145
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 11266
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8137
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 11806
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10097
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8151
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8172
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10222
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8140
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8243
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8152
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 11047
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10049
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10340
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 12314
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 11060
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 14904
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8217
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8175
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10332
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8217
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 12956
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10941
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 11821
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8143
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10340
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10078
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8175
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8149
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8141
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10179
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10983
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10340
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 12176
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10980
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 11607
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10988
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8138
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8247
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8167
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8173
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 13137
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10103
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8166
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 13276
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10340
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8152
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10081
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8140
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8157
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8140
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8240
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8241
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8141
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8249
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 10340
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 8212
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
+ },
+ {
+  "source": "MUBASHER",
+  "date": "2026-12-27",
+  "lag_sec": 0
  }
 ]
