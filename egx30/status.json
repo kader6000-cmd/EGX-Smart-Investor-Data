@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T15:47:20.154000Z",
- "mode": "close",
+ "generated_at": "2026-12-27T16:32:20.084000Z",
+ "mode": "reconcile",
  "source": "EGX_BFF",
  "coverage": 216,
  "universe": 223,
