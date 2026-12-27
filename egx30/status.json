@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T13:47:20.087000Z",
+ "generated_at": "2026-12-27T14:47:20.110000Z",
  "mode": "close",
  "source": "EGX_BFF",
  "coverage": 216,
@@ -10,8 +10,8 @@
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.7028,
-  "compared": 212
+  "identical_fraction": 0.7083,
+  "compared": 216
  },
  "errors": [],
  "session_date": "2026-12-27",
