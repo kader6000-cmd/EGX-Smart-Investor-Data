@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T12:47:04.694000Z",
+ "generated_at": "2026-12-27T13:47:04.717000Z",
  "date": "2026-12-27",
  "usd_egp": 53.8783,
  "fx": {
@@ -73,12 +73,12 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": null,
+   "usd_per_oz": 3636.99,
    "egp_per_gram": 6428.5,
    "egp_per_oz": 199948.85,
-   "egp_per_gram_24_global": null,
-   "egp_per_gram_21_global": null,
-   "egp_per_gram_18_global": null,
+   "egp_per_gram_24_global": 6300.09,
+   "egp_per_gram_21_global": 5512.58,
+   "egp_per_gram_18_global": 4725.07,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": "27 ديسمبر 2026 - 1:37 م",
@@ -104,46 +104,40 @@
  },
  "crypto": {
   "bitcoin": {
-   "usd": 49781.3,
-   "change_24h_pct": 0.98,
-   "egp": 2682131.82,
+   "usd": 49434.9,
+   "change_24h_pct": 0.28,
+   "egp": 2663468.37,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1592.08,
-   "change_24h_pct": 0.88,
-   "egp": 85778.56,
+   "usd": 1578.24,
+   "change_24h_pct": 0.01,
+   "egp": 85032.89,
    "name_ar": "إيثيريوم"
   },
   "tether": {
    "usd": 0.9992,
-   "change_24h_pct": 0.01,
+   "change_24h_pct": 0.02,
    "egp": 53.84,
    "name_ar": "تيثر"
   },
-  "binancecoin": {
-   "usd": 469.13,
-   "change_24h_pct": 0.59,
-   "egp": 25275.93,
-   "name_ar": "بينانس كوين"
-  },
   "solana": {
-   "usd": 60.4,
-   "change_24h_pct": 0.8,
-   "egp": 3254.25,
+   "usd": 59.94,
+   "change_24h_pct": 0.03,
+   "egp": 3229.47,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.8052,
-   "change_24h_pct": 0.14,
-   "egp": 43.38,
+   "usd": 0.7976,
+   "change_24h_pct": -0.8,
+   "egp": 42.97,
    "name_ar": "ريبل"
   }
  },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing gold_global, platinum; kept previous metals.platinum from 2026-12-27T11:47:04.754000Z",
+  "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "partial (kraken): missing binancecoin"
  }
 }
