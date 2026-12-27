@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T09:32:29.579000Z",
+ "generated_at": "2026-12-27T09:47:29.679000Z",
  "mode": "intraday",
  "source": "MUBASHER",
- "coverage": 213,
+ "coverage": 214,
  "universe": 223,
  "partial": false,
  "coverage_label_ar": null,
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.0813,
-  "compared": 209
+  "identical_fraction": 0.066,
+  "compared": 212
  },
  "errors": [],
  "session_date": "2026-12-27",
