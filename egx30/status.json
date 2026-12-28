@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T13:17:20.108000Z",
+ "generated_at": "2026-12-28T13:47:20.107000Z",
  "mode": "close",
- "source": "MUBASHER",
+ "source": "EGX_BFF",
  "coverage": 211,
  "universe": 223,
  "partial": false,
@@ -10,8 +10,8 @@
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.7536,
-  "compared": 207
+  "identical_fraction": 0.0095,
+  "compared": 210
  },
  "errors": [],
  "session_date": "2026-12-28",
