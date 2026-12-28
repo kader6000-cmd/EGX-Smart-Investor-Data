@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T08:32:29.685000Z",
+ "generated_at": "2026-12-28T08:47:29.684000Z",
  "mode": "intraday",
  "source": "MUBASHER",
- "coverage": 196,
+ "coverage": 200,
  "universe": 223,
  "partial": true,
- "coverage_label_ar": "بيانات جزئية: 196 من 223 سهم",
+ "coverage_label_ar": "بيانات جزئية: 200 من 223 سهم",
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.0204,
-  "compared": 196
+  "identical_fraction": 0.03,
+  "compared": 200
  },
  "errors": [
   "EGX_BFF: publish",
