@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T07:47:04.686000Z",
+ "generated_at": "2026-12-28T08:47:04.684000Z",
  "date": "2026-12-28",
  "usd_egp": 53.8815,
  "fx": {
@@ -73,12 +73,12 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3594.32,
+   "usd_per_oz": 3601.81,
    "egp_per_gram": 6428.5,
    "egp_per_oz": 199948.85,
-   "egp_per_gram_24_global": 6226.55,
-   "egp_per_gram_21_global": 5448.23,
-   "egp_per_gram_18_global": 4669.91,
+   "egp_per_gram_24_global": 6239.52,
+   "egp_per_gram_21_global": 5459.58,
+   "egp_per_gram_18_global": 4679.64,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": null,
@@ -91,9 +91,9 @@
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 41.7,
-   "egp_per_gram": 72.23,
-   "egp_per_oz": 2246.62
+   "usd_per_oz": 41.75,
+   "egp_per_gram": 72.32,
+   "egp_per_oz": 2249.47
   },
   "platinum": {
    "name_ar": "البلاتين",
@@ -104,46 +104,46 @@
  },
  "crypto": {
   "bitcoin": {
-   "usd": 47713,
-   "change_24h_pct": -3.11,
-   "egp": 2570848.01,
+   "usd": 48280.2,
+   "change_24h_pct": -1.96,
+   "egp": 2601409.6,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1523.99,
-   "change_24h_pct": -3.42,
-   "egp": 82114.87,
+   "usd": 1537.1,
+   "change_24h_pct": -2.59,
+   "egp": 82821.25,
    "name_ar": "إيثيريوم"
   },
   "tether": {
-   "usd": 0.9991,
-   "change_24h_pct": -0.02,
+   "usd": 0.999,
+   "change_24h_pct": -0.03,
    "egp": 53.83,
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 452.14,
-   "change_24h_pct": -3.92,
-   "egp": 24361.98,
+   "usd": 455.52,
+   "change_24h_pct": -3.03,
+   "egp": 24544.1,
    "name_ar": "بينانس كوين"
   },
   "solana": {
-   "usd": 58.16,
-   "change_24h_pct": -2.68,
-   "egp": 3133.75,
+   "usd": 58.71,
+   "change_24h_pct": -1.76,
+   "egp": 3163.38,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.7657,
-   "change_24h_pct": -2.94,
-   "egp": 41.26,
+   "usd": 0.7698,
+   "change_24h_pct": -2.42,
+   "egp": 41.48,
    "name_ar": "ريبل"
   }
  },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing platinum; kept previous metals.platinum from 2026-12-28T06:47:04.702000Z",
+  "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+okx)"
+  "crypto": "ok (kraken+coinbase)"
  }
 }
