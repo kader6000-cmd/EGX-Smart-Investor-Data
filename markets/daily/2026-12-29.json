@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T22:47:04.719000Z",
+ "generated_at": "2026-12-29T23:47:04.766000Z",
  "date": "2026-12-29",
  "usd_egp": 53.8818,
  "fx": {
@@ -73,15 +73,15 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3542.93,
+   "usd_per_oz": 3540.97,
    "egp_per_gram": 6400,
    "egp_per_oz": 199062.4,
-   "egp_per_gram_24_global": 6137.56,
-   "egp_per_gram_21_global": 5370.37,
-   "egp_per_gram_18_global": 4603.17,
+   "egp_per_gram_24_global": 6134.16,
+   "egp_per_gram_21_global": 5367.39,
+   "egp_per_gram_18_global": 4600.62,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
-   "price_updated_text": "29 ديسمبر 2026 - 11:58 م",
+   "price_updated_text": null,
    "egp_per_gram_24": 6400,
    "egp_per_gram_21": 5600,
    "egp_per_gram_18": 4800,
@@ -91,52 +91,52 @@
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 41.2,
-   "egp_per_gram": 71.38,
-   "egp_per_oz": 2220.06
+   "usd_per_oz": 41.12,
+   "egp_per_gram": 71.24,
+   "egp_per_oz": 2215.73
   },
   "platinum": {
    "name_ar": "البلاتين",
-   "usd_per_oz": 1390.1,
-   "egp_per_gram": 2408.12,
-   "egp_per_oz": 74901.09
+   "usd_per_oz": 1385.87,
+   "egp_per_gram": 2400.8,
+   "egp_per_oz": 74673.17
   }
  },
  "crypto": {
   "bitcoin": {
-   "usd": 48125.3,
-   "change_24h_pct": -1.72,
-   "egp": 2593077.79,
+   "usd": 48050,
+   "change_24h_pct": -1.88,
+   "egp": 2589020.49,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1538.04,
-   "change_24h_pct": -2.23,
-   "egp": 82872.36,
+   "usd": 1536.52,
+   "change_24h_pct": -2.32,
+   "egp": 82790.46,
    "name_ar": "إيثيريوم"
   },
   "tether": {
-   "usd": 0.9989,
-   "change_24h_pct": 0,
-   "egp": 53.82,
+   "usd": 0.999,
+   "change_24h_pct": 0.01,
+   "egp": 53.83,
    "name_ar": "تيثر"
   },
   "binancecoin": {
-   "usd": 457.71,
-   "change_24h_pct": -0.72,
-   "egp": 24662.24,
+   "usd": 456.25,
+   "change_24h_pct": -1.37,
+   "egp": 24583.57,
    "name_ar": "بينانس كوين"
   },
   "solana": {
-   "usd": 59.38,
-   "change_24h_pct": -1.13,
-   "egp": 3199.5,
+   "usd": 59.27,
+   "change_24h_pct": -1.32,
+   "egp": 3193.57,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.7513,
-   "change_24h_pct": -2.71,
-   "egp": 40.48,
+   "usd": 0.7488,
+   "change_24h_pct": -3.03,
+   "egp": 40.35,
    "name_ar": "ريبل"
   }
  },
