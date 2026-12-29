@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T13:47:20.076000Z",
+ "generated_at": "2026-12-29T14:47:20.140000Z",
  "mode": "close",
- "source": "TRADINGVIEW",
+ "source": "EGX_BFF",
  "coverage": 220,
  "universe": 223,
  "partial": false,
@@ -10,10 +10,11 @@
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.8136,
-  "compared": 220
+  "identical_fraction": 0.8128,
+  "compared": 219
  },
  "errors": [
+  "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg",
   "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg"
  ],
  "session_date": "2026-12-29",
