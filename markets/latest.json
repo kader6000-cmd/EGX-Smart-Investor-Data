@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T07:47:04.746000Z",
+ "generated_at": "2026-12-29T08:47:04.735000Z",
  "date": "2026-12-29",
  "usd_egp": 53.8818,
  "fx": {
@@ -73,12 +73,12 @@
  "metals": {
   "gold": {
    "name_ar": "الذهب",
-   "usd_per_oz": 3616.67,
+   "usd_per_oz": 3622.22,
    "egp_per_gram": 6411.5,
    "egp_per_oz": 199420.09,
-   "egp_per_gram_24_global": 6265.3,
-   "egp_per_gram_21_global": 5482.14,
-   "egp_per_gram_18_global": 4698.98,
+   "egp_per_gram_24_global": 6274.91,
+   "egp_per_gram_21_global": 5490.55,
+   "egp_per_gram_18_global": 4706.18,
    "price_basis": "local",
    "price_source_ar": "آي صاغة iSagha — سعر السوق المحلي",
    "price_updated_text": null,
@@ -91,9 +91,9 @@
   },
   "silver": {
    "name_ar": "الفضة",
-   "usd_per_oz": 42.61,
-   "egp_per_gram": 73.82,
-   "egp_per_oz": 2296.07
+   "usd_per_oz": 42.85,
+   "egp_per_gram": 74.23,
+   "egp_per_oz": 2308.75
   },
   "platinum": {
    "name_ar": "البلاتين",
@@ -104,46 +104,40 @@
  },
  "crypto": {
   "bitcoin": {
-   "usd": 48679,
-   "change_24h_pct": -0.59,
-   "egp": 2622912.14,
+   "usd": 48710.6,
+   "change_24h_pct": -0.53,
+   "egp": 2624614.81,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1559.95,
-   "change_24h_pct": -0.84,
-   "egp": 84052.91,
+   "usd": 1561.69,
+   "change_24h_pct": -0.72,
+   "egp": 84146.67,
    "name_ar": "إيثيريوم"
   },
   "tether": {
    "usd": 0.9988,
-   "change_24h_pct": -0.02,
+   "change_24h_pct": -0.01,
    "egp": 53.82,
    "name_ar": "تيثر"
   },
-  "binancecoin": {
-   "usd": 460.69,
-   "change_24h_pct": 1.56,
-   "egp": 24822.81,
-   "name_ar": "بينانس كوين"
-  },
   "solana": {
-   "usd": 59.79,
-   "change_24h_pct": -0.45,
-   "egp": 3221.59,
+   "usd": 59.9,
+   "change_24h_pct": -0.27,
+   "egp": 3227.52,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.7604,
-   "change_24h_pct": -1.54,
-   "egp": 40.97,
+   "usd": 0.7632,
+   "change_24h_pct": -1.17,
+   "egp": 41.12,
    "name_ar": "ريبل"
   }
  },
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "ok",
+  "metals": "partial: missing platinum; kept previous metals.platinum from 2026-12-29T07:47:04.746000Z",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "partial (kraken): missing binancecoin"
  }
 }
