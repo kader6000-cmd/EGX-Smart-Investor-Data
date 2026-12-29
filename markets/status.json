@@ -1,16 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T01:47:04.687000Z",
+ "generated_at": "2026-12-29T02:47:04.651000Z",
  "date": "2026-12-29",
  "published": true,
  "usd_egp_source": "er-api",
  "sources": {
   "fx": "ok (frankfurter+er-api)",
-  "metals": "partial: missing silver; kept previous metals.silver from 2026-12-29T00:47:04.715000Z",
+  "metals": "ok",
   "gold_local": "ok (iSagha)",
   "crypto": "ok (kraken+okx)"
  },
- "errors": {
-  "metals": "HTTP 522 from https://api.gold-api.com/price/XAG"
- }
+ "errors": {}
 }
