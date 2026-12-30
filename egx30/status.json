@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T14:47:20.110000Z",
+ "generated_at": "2026-12-30T15:47:20.112000Z",
  "mode": "close",
  "source": "EGX_BFF",
  "coverage": 220,
@@ -10,8 +10,8 @@
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.7854,
-  "compared": 219
+  "identical_fraction": 0.7883,
+  "compared": 222
  },
  "errors": [
   "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg",
