@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T12:17:30.127000Z",
+ "generated_at": "2026-12-30T12:32:29.566000Z",
  "mode": "intraday",
  "source": "TRADINGVIEW",
  "coverage": 219,
@@ -10,12 +10,12 @@
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.0868,
+  "identical_fraction": 0.0594,
   "compared": 219
  },
  "errors": [
   "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg"
  ],
  "session_date": "2026-12-30",
- "market_status": "OPEN"
+ "market_status": "AUCTION"
 }
