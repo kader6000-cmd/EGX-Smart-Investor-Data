@@ -1,24 +1,21 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T08:02:29.563000Z",
+ "generated_at": "2026-12-30T08:17:29.557000Z",
  "mode": "intraday",
  "source": "TRADINGVIEW",
- "coverage": 220,
+ "coverage": 219,
  "universe": 223,
  "partial": false,
  "coverage_label_ar": null,
  "published": true,
- "stale": true,
+ "stale": false,
  "freshness": {
-  "identical_fraction": 1,
-  "compared": 220
+  "identical_fraction": 0.1963,
+  "compared": 219
  },
  "errors": [
-  "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg",
-  "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg",
-  "egx_bff: BFF market-watch failed: Pagination incomplete: received 0 rows, API totalCount=1",
-  "eodhd: STUB: EODHD needs EODHD_API_KEY (paid fallback)"
+  "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg"
  ],
- "session_date": "2026-12-29",
+ "session_date": "2026-12-30",
  "market_status": "OPEN"
 }
