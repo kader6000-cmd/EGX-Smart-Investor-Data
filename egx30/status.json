@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T13:47:20.955000Z",
+ "generated_at": "2026-12-30T14:47:20.110000Z",
  "mode": "close",
- "source": "TRADINGVIEW",
+ "source": "EGX_BFF",
  "coverage": 220,
  "universe": 223,
  "partial": false,
@@ -14,6 +14,7 @@
   "compared": 219
  },
  "errors": [
+  "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg",
   "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg"
  ],
  "session_date": "2026-12-30",
