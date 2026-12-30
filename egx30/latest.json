@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T12:47:29.558000Z",
- "market_status": "AUCTION",
+ "generated_at": "2026-12-30T13:17:20.494000Z",
+ "market_status": "CLOSED",
  "current_session_date": "2026-12-30",
- "last_official_session_date": "2026-12-29",
+ "last_official_session_date": null,
  "source": "TRADINGVIEW",
  "coverage": 219,
  "universe": 223,
@@ -1491,25 +1491,6 @@
    "measured_lag_sec": 900,
    "change_pct": 5.555555555555555,
    "prev_close": "1.98"
-  },
-  {
-   "symbol": "ELEC",
-   "isin": "EGS3G231C011",
-   "price": "1.56",
-   "price_money4": 15600,
-   "open": "1.58",
-   "high": "1.58",
-   "low": "1.53",
-   "volume": 44031223,
-   "value_egp": 68688707,
-   "session_date": "2026-12-29",
-   "as_of": "2026-12-29T13:32:20.076000Z",
-   "source": "TRADINGVIEW",
-   "price_type": "OFFICIAL_CLOSE",
-   "close_basis": "LAST_TRADE",
-   "measured_lag_sec": 900,
-   "change_pct": -0.6369426751592356,
-   "prev_close": "1.57"
   },
   {
    "symbol": "ELKA",
