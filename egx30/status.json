@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T07:47:29.578000Z",
+ "generated_at": "2026-12-30T08:02:29.563000Z",
  "mode": "intraday",
  "source": "TRADINGVIEW",
  "coverage": 220,
@@ -20,5 +20,5 @@
   "eodhd: STUB: EODHD needs EODHD_API_KEY (paid fallback)"
  ],
  "session_date": "2026-12-29",
- "market_status": "PRE_OPEN"
+ "market_status": "OPEN"
 }
