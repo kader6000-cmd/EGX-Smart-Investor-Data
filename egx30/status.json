@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T13:17:20.179000Z",
+ "generated_at": "2026-12-31T13:47:20.110000Z",
  "mode": "close",
  "source": "TRADINGVIEW",
  "coverage": 220,
@@ -8,16 +8,13 @@
  "partial": false,
  "coverage_label_ar": null,
  "published": true,
- "stale": true,
+ "stale": false,
  "freshness": {
-  "identical_fraction": 1,
+  "identical_fraction": 0.8493,
   "compared": 219
  },
  "errors": [
-  "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg",
-  "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg",
-  "EGX_BFF: stale",
-  "eodhd: STUB: EODHD needs EODHD_API_KEY (paid fallback)"
+  "mubasher: Mubasher HTTP 500 from https://old-english1.mubasher.info/api/1/stocks/prices?country=eg"
  ],
  "session_date": "2026-12-31",
  "market_status": "CLOSED"
