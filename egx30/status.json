@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T08:47:29.547000Z",
+ "generated_at": "2026-12-31T09:02:29.537000Z",
  "mode": "intraday",
  "source": "TRADINGVIEW",
  "coverage": 220,
@@ -10,7 +10,7 @@
  "published": true,
  "stale": false,
  "freshness": {
-  "identical_fraction": 0.0727,
+  "identical_fraction": 0.0636,
   "compared": 220
  },
  "errors": [
