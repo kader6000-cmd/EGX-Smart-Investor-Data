@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T22:47:04.695000Z",
+ "generated_at": "2027-01-01T23:47:04.740000Z",
  "date": "2027-01-01",
  "usd_egp": 53.3624,
  "fx": {
@@ -104,39 +104,33 @@
  },
  "crypto": {
   "bitcoin": {
-   "usd": 47422.4,
-   "change_24h_pct": -3.87,
-   "egp": 2530573.08,
+   "usd": 47215.2,
+   "change_24h_pct": -4.29,
+   "egp": 2519516.39,
    "name_ar": "بيتكوين"
   },
   "ethereum": {
-   "usd": 1560.27,
-   "change_24h_pct": -2.33,
-   "egp": 83259.75,
+   "usd": 1544.43,
+   "change_24h_pct": -3.32,
+   "egp": 82414.49,
    "name_ar": "إيثيريوم"
   },
   "tether": {
    "usd": 0.9988,
-   "change_24h_pct": 0.02,
+   "change_24h_pct": 0.01,
    "egp": 53.3,
    "name_ar": "تيثر"
   },
-  "binancecoin": {
-   "usd": 450.15,
-   "change_24h_pct": -2.84,
-   "egp": 24021.08,
-   "name_ar": "بينانس كوين"
-  },
   "solana": {
-   "usd": 58.95,
-   "change_24h_pct": -1.31,
-   "egp": 3145.71,
+   "usd": 58.43,
+   "change_24h_pct": -2.18,
+   "egp": 3117.97,
    "name_ar": "سولانا"
   },
   "ripple": {
-   "usd": 0.7294,
-   "change_24h_pct": -1.28,
-   "egp": 38.92,
+   "usd": 0.7272,
+   "change_24h_pct": -1.56,
+   "egp": 38.81,
    "name_ar": "ريبل"
   }
  },
@@ -144,6 +138,6 @@
   "fx": "ok (frankfurter+er-api)",
   "metals": "ok",
   "gold_local": "ok (iSagha)",
-  "crypto": "ok (kraken+coinbase)"
+  "crypto": "partial (kraken): missing binancecoin"
  }
 }
